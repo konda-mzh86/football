@@ -1,0 +1,1550 @@
+<!DOCTYPE html>
+<html lang="ru" class="no-js">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Футбол и мини-футбол в пгт Междуреченский — секция РСШ им. И.В. Пахтышева</title>
+<meta name="description" content="Секция футбола и мини-футбола (футзала) для детей и подростков в пгт Междуреченский, Кондинский район, ХМАО — Югра. Тренировки на базе МБУ ДО РСШ им. И.В. Пахтышева под руководством тренеров Очагова П.В. и Калигина А.Н. Запись: +7 (34677) 35-704.">
+<meta name="theme-color" content="#0B132B">
+<!-- Фавикон: реальный логотип клуба; SVG-эмблема остаётся запасным вариантом, пока файла нет -->
+<link rel="icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='14' fill='%230B132B'/%3E%3Ccircle cx='32' cy='32' r='20' fill='%23FFFFFF'/%3E%3Cpath d='M32 22l9.5 6.9-3.6 11.1H26.1l-3.6-11.1z' fill='%230B132B'/%3E%3Cpath d='M32 12v10M49.5 25.5l-8 3.4M43 49l-5.1-9M21 49l5.1-9M14.5 25.5l8 3.4' stroke='%230B132B' stroke-width='2.5'/%3E%3C/svg%3E">
+<link rel="icon" type="image/jpeg" href="images/logo.jpg">
+<link rel="preconnect" href="https://cdn.jsdelivr.net" crossorigin>
+<!-- Шрифты через CDN Fontsource: Russo One (заголовки, кириллица) + Inter Variable (текст, кириллица) -->
+<link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/@fontsource/russo-one@5/index.css">
+<link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/@fontsource-variable/inter@5/index.css">
+<style>
+/* ============================================================
+   ФУТБОЛ | МЕЖДУРЕЧЕНСКИЙ — палитра ночного стадиона и газона
+   ============================================================ */
+:root{
+  --night:#0B132B; --night-2:#0E1B3A; --night-3:#13224A; --ink:#050A1C;
+  --green:#198754; --green-deep:#0F5132; --green-dark:#0A3B24;
+  --lime:#A3E635; --lime-2:#C3F55C; --lime-soft:rgba(163,230,53,.13);
+  --white:#FFFFFF; --text:#EAF0FF; --muted:#A9B6D8; --muted-2:#7C8BB0;
+  --line:rgba(255,255,255,.09); --chalk:rgba(255,255,255,.07);
+  --vk:#0077FF; --amber:#F2C14E; --red:#E4573D; --info:#4CC3FF; --ok:#3DDC84;
+  --radius:18px; --header-h:76px;
+  --font-display:'Russo One','Arial Black',sans-serif;
+  --font-body:'Inter Variable','Inter','Segoe UI',system-ui,sans-serif;
+  --ease:cubic-bezier(.22,.61,.36,1);
+}
+*,*::before,*::after{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth;scrollbar-gutter:stable;overflow-x:hidden}
+body{
+  font-family:var(--font-body);background:var(--night);color:var(--text);
+  font-size:16px;line-height:1.6;overflow-x:hidden;
+  -webkit-font-smoothing:antialiased;text-rendering:optimizeLegibility;
+}
+body.locked{overflow:hidden}
+/* зерно поверх фонов — лёгкая «плёночная» фактура */
+body::after{
+  content:'';position:fixed;inset:0;z-index:4;pointer-events:none;opacity:.045;
+  background-image:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='160' height='160'%3E%3Cfilter id='n'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='0.9' numOctaves='2'/%3E%3C/filter%3E%3Crect width='160' height='160' filter='url(%23n)'/%3E%3C/svg%3E");
+}
+::selection{background:var(--lime);color:var(--night)}
+img{max-width:100%}
+a{color:var(--lime)}
+button{font-family:inherit}
+:focus-visible{outline:3px solid var(--lime);outline-offset:3px;border-radius:6px}
+/* скроллбар в палитре сайта */
+html{scrollbar-color:#198754 #0B132B;scrollbar-width:auto}
+::-webkit-scrollbar{width:12px;height:10px}
+::-webkit-scrollbar-track{background:#0B132B}
+::-webkit-scrollbar-thumb{background:linear-gradient(180deg,#198754,#0F5132);border-radius:8px;border:3px solid #0B132B}
+::-webkit-scrollbar-thumb:hover{background:linear-gradient(180deg,#A3E635,#198754)}
+.skip-link{position:fixed;top:-60px;left:16px;z-index:400;background:var(--lime);color:var(--night);padding:10px 16px;border-radius:10px;font-weight:700;text-decoration:none;transition:top .2s}
+.skip-link:focus{top:12px}
+.container{max-width:1200px;margin:0 auto;padding:0 24px;position:relative;z-index:1}
+.section{position:relative;padding:96px 0;overflow:hidden;border-top:1px solid rgba(255,255,255,.05)}
+section[id]{scroll-margin-top:calc(var(--header-h) + 12px)}
+.section-green{background:linear-gradient(150deg,#0F5132 0%,#0B3D26 55%,#0A3320 100%)}
+.section-green::before{content:'';position:absolute;inset:0;pointer-events:none;background:repeating-linear-gradient(90deg,rgba(255,255,255,.025) 0 90px,transparent 90px 180px)}
+.section-alt{background:linear-gradient(180deg,#0A1126 0%,#0B132B 100%)}
+.pitch-decor{position:absolute;pointer-events:none;color:var(--white);opacity:.07;z-index:0}
+.kicker{display:inline-flex;align-items:center;gap:9px;font-size:12px;font-weight:800;letter-spacing:2.5px;text-transform:uppercase;color:var(--lime);margin-bottom:14px}
+.kicker::before{content:'';width:8px;height:8px;border-radius:50%;background:var(--lime);box-shadow:0 0 12px var(--lime)}
+.section-green .kicker{color:var(--lime-2)}
+h1,h2,h3,.display{font-family:var(--font-display);font-weight:400;line-height:1.18;letter-spacing:.3px}
+h1,h2{overflow-wrap:break-word}
+h2{font-size:clamp(26px,3.6vw,42px);color:var(--white)}
+.lead{margin-top:14px;max-width:720px;color:var(--muted);font-size:16.5px}
+.section-green .lead{color:#CDE8D8}
+.section-head{margin-bottom:44px}
+/* ---------- кнопки ---------- */
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:10px;font-family:var(--font-display);font-size:15px;letter-spacing:.4px;padding:15px 26px;border-radius:12px;border:2px solid transparent;cursor:pointer;text-decoration:none;white-space:nowrap;transition:transform .2s var(--ease),box-shadow .25s,background .2s,border-color .2s,color .2s}
+.btn:active{transform:translateY(0) scale(.97)}
+.btn-lime{background:linear-gradient(135deg,var(--lime),var(--lime-2));color:var(--night);box-shadow:0 8px 26px rgba(163,230,53,.28)}
+.btn-lime:hover{transform:translateY(-2px);box-shadow:0 14px 34px rgba(163,230,53,.42)}
+.btn-ghost{border-color:rgba(255,255,255,.35);color:var(--white);background:rgba(255,255,255,.04)}
+.btn-ghost:hover{transform:translateY(-2px);border-color:var(--lime);color:var(--lime);background:var(--lime-soft)}
+.btn-vk{background:var(--vk);color:#fff;box-shadow:0 8px 24px rgba(0,119,255,.3)}
+.btn-vk:hover{transform:translateY(-2px);box-shadow:0 14px 32px rgba(0,119,255,.45)}
+.btn-sm{padding:10px 18px;font-size:13px;border-radius:10px;min-height:44px}
+.btn[disabled]{opacity:.6;pointer-events:none}
+.icon-btn{width:46px;height:46px;border-radius:50%;border:1px solid rgba(163,230,53,.45);background:rgba(11,19,43,.85);color:var(--lime);display:grid;place-items:center;cursor:pointer;transition:.2s;flex:none}
+.icon-btn:hover{background:var(--lime);color:var(--night)}
+.chip{display:inline-flex;align-items:center;gap:8px;font-size:13px;font-weight:600;color:var(--text);background:rgba(11,19,43,.62);border:1px solid var(--line);padding:8px 14px;border-radius:999px;backdrop-filter:blur(6px)}
+.chip svg{color:var(--lime);flex:none}
+/* ---------- шапка ---------- */
+#progress{position:fixed;top:0;left:0;height:3px;width:0;z-index:120;background:linear-gradient(90deg,var(--green),var(--lime));box-shadow:0 0 10px rgba(163,230,53,.6)}
+#header{position:fixed;top:0;left:0;right:0;z-index:90;height:var(--header-h);display:flex;align-items:center;border-bottom:1px solid transparent;background:linear-gradient(180deg,rgba(5,10,28,.78),rgba(5,10,28,.4));backdrop-filter:blur(14px);-webkit-backdrop-filter:blur(14px);transition:background .3s,border-color .3s,box-shadow .3s}
+#header.scrolled{background:rgba(7,12,30,.94);border-color:var(--line);box-shadow:0 10px 30px rgba(2,6,18,.5)}
+.header-inner{display:flex;align-items:center;justify-content:space-between;gap:18px;width:100%}
+.logo{display:flex;align-items:center;gap:12px;text-decoration:none;min-width:0}
+.logo-img{width:46px;height:46px;object-fit:cover;border-radius:12px;border:2px solid var(--lime);flex:none;display:block;background:var(--night-2);filter:drop-shadow(0 4px 12px rgba(163,230,53,.25))}
+.logo-text{font-family:var(--font-display);color:var(--white);font-size:19px;line-height:1;white-space:nowrap}
+.logo-text .sep{color:var(--lime);margin:0 7px}
+.logo-text .town{font-size:11px;letter-spacing:2.4px;color:var(--muted);vertical-align:2px}
+.main-nav{display:flex;gap:26px}
+.nav-link{position:relative;font-size:12.5px;font-weight:700;letter-spacing:1px;text-transform:uppercase;color:var(--muted);text-decoration:none;padding:6px 0;transition:color .2s}
+.nav-link::after{content:'';position:absolute;left:0;right:0;bottom:0;height:2px;background:var(--lime);border-radius:2px;transform:scaleX(0);transform-origin:left;transition:transform .25s var(--ease)}
+.nav-link:hover{color:var(--white)}
+.nav-link.active{color:var(--lime)}
+.nav-link.active::after{transform:scaleX(1)}
+.header-actions{display:flex;align-items:center;gap:12px}
+.burger{display:none;width:44px;height:44px;border-radius:11px;border:1px solid var(--line);background:rgba(255,255,255,.05);cursor:pointer;flex-direction:column;align-items:center;justify-content:center;gap:5px}
+.burger span{display:block;width:20px;height:2px;background:var(--lime);border-radius:2px;transition:transform .25s var(--ease),opacity .2s}
+.burger.open span:nth-child(1){transform:translateY(7px) rotate(45deg)}
+.burger.open span:nth-child(2){opacity:0}
+.burger.open span:nth-child(3){transform:translateY(-7px) rotate(-45deg)}
+.menu-scrim{position:fixed;inset:0;z-index:86;background:rgba(3,7,18,.6);backdrop-filter:blur(3px)}
+.mobile-menu{position:fixed;top:var(--header-h);left:0;right:0;z-index:88;background:rgba(7,12,30,.98);border-bottom:1px solid rgba(163,230,53,.25);padding:14px 24px 22px;transform:translateY(-14px);opacity:0;visibility:hidden;transition:.28s var(--ease);max-height:calc(100vh - var(--header-h));overflow:auto}
+.mobile-menu.open{transform:none;opacity:1;visibility:visible}
+.m-link{display:flex;align-items:center;justify-content:space-between;font-family:var(--font-display);font-size:17px;color:var(--text);text-decoration:none;padding:13px 4px;border-bottom:1px dashed var(--line);min-height:50px}
+.m-link::after{content:'→';color:var(--lime);font-family:var(--font-body)}
+.m-link:hover{color:var(--lime)}
+.m-contacts{display:flex;flex-wrap:wrap;gap:10px;margin-top:16px}
+/* ---------- hero ---------- */
+.hero{position:relative;min-height:100vh;min-height:100svh;display:flex;flex-direction:column;justify-content:center;padding:calc(var(--header-h) + 56px) 0 120px;overflow:hidden;background:var(--night)}
+.hero-art{position:absolute;inset:0;z-index:0}
+.hero-art svg{width:100%;height:100%;display:block}
+.hero-shade{position:absolute;inset:0;z-index:0;background:linear-gradient(90deg,rgba(7,12,30,.95) 0%,rgba(7,12,30,.82) 34%,rgba(7,12,30,.3) 64%,rgba(7,12,30,.18) 100%),linear-gradient(0deg,rgba(7,12,30,.92) 0%,transparent 26%)}
+.hero-content{max-width:820px}
+.hero-badge{display:inline-flex;align-items:center;gap:9px;font-size:11.5px;font-weight:800;letter-spacing:1.8px;text-transform:uppercase;color:var(--lime);background:var(--lime-soft);border:1px solid rgba(163,230,53,.35);padding:9px 16px;border-radius:999px;margin-bottom:22px}
+.hero h1{font-size:clamp(29px,4.8vw,56px);color:var(--white);max-width:800px}
+.hero h1 .accent{color:var(--lime)}
+.hero-sub{margin-top:20px;max-width:660px;font-size:17px;color:var(--muted)}
+.hero-sub strong{color:var(--text);font-weight:600}
+.hero-btns{display:flex;flex-wrap:wrap;gap:14px;margin-top:30px}
+.hero-chips{display:flex;flex-wrap:wrap;gap:10px;margin-top:26px}
+.hero-stats{display:flex;flex-wrap:wrap;gap:34px;margin-top:46px}
+.stat{border-left:2px solid rgba(163,230,53,.45);padding-left:16px}
+.stat-num{font-family:var(--font-display);font-size:40px;color:var(--lime);line-height:1}
+.stat-label{margin-top:6px;font-size:12px;font-weight:700;letter-spacing:1.2px;text-transform:uppercase;color:var(--muted)}
+.scroll-hint{position:absolute;left:50%;bottom:76px;transform:translateX(-50%);z-index:1;opacity:.7}
+.mouse{display:block;width:24px;height:38px;border:2px solid rgba(255,255,255,.5);border-radius:13px;position:relative}
+.wheel{position:absolute;left:50%;top:7px;width:4px;height:8px;margin-left:-2px;border-radius:3px;background:var(--lime);animation:wheelDrop 1.8s ease-in-out infinite}
+.ticker-wrap{position:absolute;left:-2%;right:-2%;bottom:-16px;z-index:2;transform:rotate(-1.1deg)}
+.ticker{background:linear-gradient(90deg,var(--lime),#D3F878,var(--lime));color:var(--night);overflow:hidden;padding:11px 0;box-shadow:0 -8px 30px rgba(163,230,53,.25)}
+.ticker-track{display:flex;align-items:center;width:max-content;animation:tickerMove 26s linear infinite}
+.ticker:hover .ticker-track{animation-play-state:paused}
+.tk{font-family:var(--font-display);font-size:14px;letter-spacing:1.5px;white-space:nowrap;margin-right:26px}
+.tk-ball{width:15px;height:15px;flex:none;margin-right:26px}
+.no-js .ticker-track{animation:none}
+/* анимации внутри hero-иллюстрации */
+.beam{animation:beamPulse 7s ease-in-out infinite alternate;animation-delay:var(--d,0s)}
+.mote{animation:moteFloat var(--dur,10s) linear infinite;animation-delay:var(--d,0s);transform-box:fill-box;transform-origin:center}
+.ring-pulse{animation:ringPulse 5s ease-in-out infinite;transform-box:fill-box;transform-origin:center}
+/* ---------- о секции ---------- */
+#about{background:radial-gradient(900px 480px at 8% 0%,rgba(25,135,84,.16),transparent 60%),var(--night)}
+.cards-4{display:grid;grid-template-columns:repeat(4,1fr);gap:18px}
+.card{position:relative;background:linear-gradient(165deg,#13224A 0%,#0D1730 100%);border:1px solid var(--line);border-radius:var(--radius);padding:26px;overflow:hidden;transition:transform .3s var(--ease),border-color .3s,box-shadow .3s}
+.card::before{content:'';position:absolute;inset:0;background:radial-gradient(420px 220px at 100% 0%,rgba(163,230,53,.1),transparent 62%);opacity:0;transition:opacity .3s}
+.card:hover{transform:translateY(-6px);border-color:rgba(163,230,53,.45);box-shadow:0 18px 44px rgba(2,6,18,.55)}
+.card:hover::before{opacity:1}
+.card-num{font-family:var(--font-display);font-size:13px;letter-spacing:2px;color:rgba(163,230,53,.75)}
+.card-icon{width:52px;height:52px;border-radius:14px;background:var(--lime-soft);border:1px solid rgba(163,230,53,.28);display:grid;place-items:center;margin:16px 0 18px;color:var(--lime)}
+.card h3{font-size:18px;color:var(--white);margin-bottom:10px}
+.card p{font-size:14.5px;color:var(--muted);line-height:1.65}
+/* ---------- тренерский штаб ---------- */
+.coach-shell{max-width:1020px;margin:0 auto}
+.coach-duo{display:grid;grid-template-columns:1fr 1fr;gap:26px}
+.coach-card{background:rgba(5,10,28,.35);border:1px solid rgba(255,255,255,.14);border-radius:20px;padding:20px;transition:transform .3s var(--ease),border-color .3s,box-shadow .3s}
+.coach-card:hover{transform:translateY(-6px);border-color:rgba(163,230,53,.5);box-shadow:0 22px 50px rgba(2,6,18,.5)}
+.coach-card .portrait{box-shadow:none;margin-bottom:18px}
+.coach-card-body h3{font-size:21px;color:var(--white);margin-bottom:10px}
+.coach-card-body .coach-role{margin:0 0 14px}
+.coach-card-body p{color:#D7ECDF;font-size:14.5px;line-height:1.65}
+.coach-shared{margin-top:34px}
+.coach-shared .principles{max-width:none;grid-template-columns:repeat(4,1fr);margin:0 0 22px}
+.coach-shared .director{max-width:none;margin-bottom:22px}
+.portrait{position:relative;border-radius:20px;overflow:hidden;border:1px solid rgba(255,255,255,.18);background:var(--night);aspect-ratio:4/5;box-shadow:0 26px 60px rgba(2,6,18,.5)}
+.portrait img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;display:block}
+.portrait::before,.portrait::after{content:'';position:absolute;width:34px;height:34px;border:3px solid var(--lime);z-index:2;pointer-events:none}
+.portrait::before{top:12px;left:12px;border-right:none;border-bottom:none;border-radius:8px 0 0 0}
+.portrait::after{bottom:12px;right:12px;border-left:none;border-top:none;border-radius:0 0 8px 0}
+.portrait-label{position:absolute;left:0;right:0;bottom:0;z-index:1;padding:44px 18px 14px;background:linear-gradient(180deg,transparent,rgba(4,9,22,.92));font-size:13px;color:var(--muted)}
+.portrait-label strong{display:block;font-family:var(--font-display);font-weight:400;font-size:16px;color:var(--white);letter-spacing:.4px}
+.coach-role{display:inline-flex;align-items:center;gap:8px;font-size:12.5px;font-weight:800;letter-spacing:1.6px;text-transform:uppercase;color:var(--night);background:var(--lime);padding:7px 14px;border-radius:8px;margin:14px 0 20px}
+.principles{display:grid;grid-template-columns:1fr 1fr;gap:10px;margin:22px 0 26px;max-width:640px}
+.principle{display:flex;align-items:center;gap:10px;font-size:14px;font-weight:600;color:var(--white);background:rgba(5,10,28,.35);border:1px solid rgba(255,255,255,.14);border-radius:12px;padding:12px 14px}
+.principle svg{color:var(--lime);flex:none}
+.director{display:flex;align-items:center;gap:14px;background:rgba(5,10,28,.4);border:1px solid rgba(255,255,255,.14);border-radius:14px;padding:14px 16px;max-width:640px;margin-bottom:26px}
+.director-avatar{width:46px;height:46px;border-radius:50%;background:linear-gradient(135deg,var(--lime),var(--green));color:var(--night);display:grid;place-items:center;font-family:var(--font-display);font-size:15px;flex:none}
+.director strong{display:block;font-size:15px;color:var(--white)}
+.director span{font-size:12.5px;color:#B9D8C6}
+.coach-cta{display:flex;flex-wrap:wrap;gap:12px}
+/* ---------- группы / вкладки ---------- */
+#groups{background:radial-gradient(800px 500px at 90% 20%,rgba(25,135,84,.12),transparent 60%),var(--night)}
+.tabs{display:flex;gap:8px;background:rgba(11,19,43,.7);border:1px solid var(--line);padding:8px;border-radius:16px;width:max-content;max-width:100%;overflow-x:auto}
+.tab-btn{font-family:var(--font-display);font-size:15px;color:var(--muted);padding:11px 22px;border-radius:11px;border:1px solid transparent;background:transparent;cursor:pointer;display:flex;flex-direction:column;align-items:flex-start;gap:3px;transition:.25s;white-space:nowrap}
+.tab-btn small{font-family:var(--font-body);font-size:10.5px;font-weight:800;letter-spacing:1.8px;text-transform:uppercase;color:var(--muted-2)}
+.tab-btn:hover{color:var(--white);border-color:rgba(163,230,53,.3)}
+.tab-btn.active{background:linear-gradient(135deg,var(--lime),var(--lime-2));color:var(--night);box-shadow:0 6px 20px rgba(163,230,53,.3)}
+.tab-btn.active small{color:rgba(11,19,43,.72)}
+.tab-panel{display:none;margin-top:28px}
+.tab-panel.active{display:grid;grid-template-columns:1.05fr .95fr;gap:36px;animation:panelIn .45s var(--ease)}
+.tab-panel h3{font-size:23px;color:var(--white);margin-bottom:12px}
+.tab-panel>div>p{color:var(--muted);font-size:15px;max-width:560px}
+.skills{list-style:none;margin-top:18px;display:grid;gap:10px}
+.skills li{display:flex;gap:11px;align-items:flex-start;font-size:14.5px;color:var(--text)}
+.skills svg{color:var(--lime);flex:none;margin-top:3px}
+.panel-tags{display:flex;flex-wrap:wrap;gap:8px;margin-top:18px}
+.panel-tag{font-size:11.5px;font-weight:800;letter-spacing:1.2px;text-transform:uppercase;color:var(--lime);background:var(--lime-soft);border:1px solid rgba(163,230,53,.3);padding:6px 12px;border-radius:999px}
+.drill{background:linear-gradient(165deg,#13224A,#0D1730);border:1px solid var(--line);border-radius:18px;padding:18px;align-self:start}
+.drill svg{width:100%;height:auto;display:block}
+.drill-cap{margin-top:10px;font-size:12px;color:var(--muted-2);text-align:center}
+.drill-legend{display:flex;flex-wrap:wrap;justify-content:center;gap:14px;margin-top:10px;font-size:11.5px;color:var(--muted)}
+.drill-legend i{display:inline-block;width:10px;height:10px;border-radius:50%;margin-right:6px;vertical-align:-1px}
+.flow{stroke-dasharray:7 7;animation:dashMove 1.5s linear infinite}
+.flow-slow{stroke-dasharray:5 8;animation:dashMove 2.2s linear infinite}
+.note{margin-top:28px;display:flex;gap:14px;align-items:flex-start;background:rgba(76,195,255,.08);border:1px solid rgba(76,195,255,.32);border-radius:14px;padding:16px 18px;font-size:14.5px;color:var(--text)}
+.note svg{color:var(--info);flex:none;margin-top:2px}
+.note a{font-weight:700}
+/* ---------- галерея ---------- */
+#gallery{background:radial-gradient(900px 520px at 100% 100%,rgba(163,230,53,.07),transparent 55%),#0A1126}
+.gallery-grid{display:grid;gap:14px;grid-template-columns:repeat(3,1fr);grid-auto-rows:225px;grid-template-areas:"a b b" "a c d";grid-auto-flow:dense}
+.g-a{grid-area:a}.g-b{grid-area:b}.g-c{grid-area:c}.g-d{grid-area:d}
+.g-item{position:relative;border-radius:16px;overflow:hidden;border:1px solid var(--line);cursor:zoom-in;background:var(--night-2);animation:itemIn .5s var(--ease) both;transition:border-color .3s,box-shadow .3s}
+.g-item:hover{border-color:rgba(163,230,53,.5);box-shadow:0 16px 40px rgba(2,6,18,.55)}
+.g-item img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;transition:transform .65s var(--ease)}
+.g-item:hover img{transform:scale(1.07)}
+.g-cap{position:absolute;left:0;right:0;bottom:0;padding:44px 14px 12px;background:linear-gradient(180deg,transparent,rgba(4,9,22,.94));display:flex;flex-direction:column;gap:7px;transform:translateY(5px);transition:transform .35s var(--ease)}
+.g-item:hover .g-cap{transform:none}
+.g-tag{align-self:flex-start;font-size:10.5px;font-weight:800;letter-spacing:1.5px;text-transform:uppercase;color:var(--night);background:var(--lime);padding:3px 9px;border-radius:6px}
+.g-text{font-size:13.5px;line-height:1.45;color:var(--white);display:-webkit-box;-webkit-line-clamp:2;-webkit-box-orient:vertical;overflow:hidden}
+.g-index{position:absolute;top:10px;left:10px;font-family:var(--font-display);font-size:12px;color:var(--white);background:rgba(5,10,28,.74);border:1px solid var(--line);padding:4px 10px;border-radius:8px;backdrop-filter:blur(4px)}
+.g-zoom{position:absolute;top:10px;right:10px;width:34px;height:34px;border-radius:10px;background:rgba(5,10,28,.74);border:1px solid rgba(163,230,53,.45);display:grid;place-items:center;color:var(--lime);opacity:0;transform:scale(.8);transition:.25s}
+.g-item:hover .g-zoom,.g-item:focus-visible .g-zoom{opacity:1;transform:none}
+/* ---------- лайтбокс ---------- */
+.modal{position:fixed;inset:0;z-index:200;touch-action:pan-y;display:flex;align-items:center;justify-content:center;padding:20px;opacity:0;visibility:hidden;transition:opacity .25s,visibility .25s}
+.modal.open{opacity:1;visibility:visible}
+.modal-backdrop{position:absolute;inset:0;background:rgba(4,8,20,.93);backdrop-filter:blur(10px);-webkit-backdrop-filter:blur(10px)}
+.lb-stage{position:relative;z-index:1;width:100%;height:100%;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:14px;pointer-events:none}
+.lb-stage>*{pointer-events:auto}
+#lbImg{max-width:min(1150px,92vw);max-height:70vh;border-radius:14px;border:1px solid rgba(255,255,255,.15);box-shadow:0 30px 90px rgba(0,0,0,.65);background:var(--night-2);object-fit:contain;user-select:none}
+.lb-meta{display:flex;flex-direction:column;align-items:center;gap:7px;text-align:center;max-width:760px;padding:0 60px}
+#lbCaption{font-size:15px;color:var(--text)}
+.lb-top{position:absolute;top:16px;left:20px;right:20px;z-index:3;display:flex;justify-content:space-between;align-items:center}
+.lb-counter{font-family:var(--font-display);font-size:14px;letter-spacing:2px;color:var(--lime);background:rgba(11,19,43,.8);border:1px solid rgba(163,230,53,.4);padding:10px 16px;border-radius:11px}
+.lb-arrow{position:absolute;top:50%;transform:translateY(-50%);z-index:3;width:54px;height:54px;border-radius:50%;background:rgba(11,19,43,.85);border:1px solid rgba(163,230,53,.5);color:var(--lime);display:grid;place-items:center;cursor:pointer;transition:.2s}
+.lb-arrow:hover{background:var(--lime);color:var(--night);box-shadow:0 0 26px rgba(163,230,53,.45)}
+.lb-prev{left:18px}.lb-next{right:18px}
+.medical{display:flex;gap:12px;align-items:flex-start;background:rgba(242,193,78,.09);border:1px solid rgba(242,193,78,.4);border-radius:13px;padding:14px 16px;font-size:13.5px;color:#F4DFAE}
+.medical svg{color:var(--amber);flex:none;margin-top:2px}
+/* ---------- площадки ---------- */
+.venues-grid{display:grid;grid-template-columns:1fr 1fr;gap:22px}
+.venue-card{background:linear-gradient(170deg,#0E1B3A,#0B132B);border:1px solid rgba(255,255,255,.16);border-radius:20px;overflow:hidden;transition:transform .3s var(--ease),border-color .3s,box-shadow .3s;display:flex;flex-direction:column}
+.venue-card:hover{transform:translateY(-6px);border-color:rgba(163,230,53,.5);box-shadow:0 22px 50px rgba(2,6,18,.55)}
+.venue-art{height:196px;position:relative;border-bottom:1px solid var(--line);flex:none;overflow:hidden;background:var(--night-2)}
+.venue-art img{width:100%;height:100%;object-fit:cover;display:block;transition:transform .65s var(--ease)}
+.venue-card:hover .venue-art img{transform:scale(1.05)}
+.venue-body{padding:24px;display:flex;flex-direction:column;gap:14px;flex:1}
+.venue-tag{align-self:flex-start;font-size:11px;font-weight:800;letter-spacing:1.6px;text-transform:uppercase;color:var(--lime);background:var(--lime-soft);border:1px solid rgba(163,230,53,.32);padding:6px 12px;border-radius:999px}
+.venue-body h3{font-size:20px;color:var(--white)}
+.venue-addr{display:flex;gap:10px;font-size:14px;color:var(--muted);line-height:1.55}
+.venue-addr svg{color:var(--lime);flex:none;margin-top:3px}
+.venue-feats{list-style:none;display:grid;gap:8px}
+.venue-feats li{display:flex;gap:10px;font-size:14px;color:var(--text)}
+.venue-feats svg{color:var(--lime);flex:none;margin-top:3px}
+.venue-actions{display:flex;flex-wrap:wrap;gap:12px;margin-top:auto;padding-top:6px}
+.map-link{display:inline-flex;align-items:center;gap:7px;font-size:13.5px;font-weight:700;color:var(--lime);text-decoration:none}
+.map-link:hover{text-decoration:underline}
+/* ---------- как записаться ---------- */
+#signup{background:radial-gradient(820px 520px at 12% 88%,rgba(25,135,84,.16),transparent 60%),var(--night)}
+.signup-grid{display:grid;grid-template-columns:1fr 1fr;gap:44px;align-items:start}
+.signup-left h3{font-size:20px;color:var(--white)}
+.steps{list-style:none;margin:24px 0;display:grid;gap:14px;counter-reset:step}
+.steps li{display:flex;gap:14px;align-items:flex-start;font-size:15px;color:var(--text);counter-increment:step}
+.steps li::before{content:counter(step);flex:none;width:32px;height:32px;border-radius:50%;background:var(--lime-soft);border:1.5px solid rgba(163,230,53,.5);color:var(--lime);font-family:var(--font-display);font-size:14px;display:grid;place-items:center}
+.contact-card{background:linear-gradient(170deg,#15264E,#0D1730);border:1px solid var(--line);border-top:3px solid var(--lime);border-radius:20px;padding:30px;box-shadow:0 26px 60px rgba(2,6,18,.5)}
+.contact-card h3{font-size:20px;color:var(--white);margin-bottom:10px}
+.contact-lead{font-size:14px;color:var(--muted);line-height:1.6}
+.contact-list{display:grid;gap:12px;margin-top:20px}
+.contact-row{display:flex;align-items:center;gap:15px;padding:16px 18px;border:1px solid var(--line);border-radius:14px;background:rgba(5,10,28,.45);text-decoration:none;min-height:64px;transition:transform .25s var(--ease),border-color .25s,background .25s,box-shadow .25s}
+.contact-row:hover{transform:translateY(-2px);border-color:rgba(163,230,53,.5);background:rgba(163,230,53,.06);box-shadow:0 12px 30px rgba(2,6,18,.45)}
+.contact-row.coach{border-color:rgba(163,230,53,.5);background:rgba(163,230,53,.07)}
+.contact-row.coach:hover{background:rgba(163,230,53,.12)}
+.contact-row.coach .contact-icon{background:var(--lime);border-color:var(--lime);color:var(--night)}
+.contact-icon{width:48px;height:48px;border-radius:12px;background:var(--lime-soft);border:1px solid rgba(163,230,53,.3);display:grid;place-items:center;color:var(--lime);flex:none}
+.contact-row.vk .contact-icon{background:rgba(0,119,255,.15);border-color:rgba(0,119,255,.45);color:#7CC0FF}
+.contact-text{flex:1;min-width:0}
+.contact-label{display:block;font-size:10.5px;font-weight:800;letter-spacing:1.6px;text-transform:uppercase;color:var(--muted-2)}
+.contact-value{display:block;font-family:var(--font-display);font-size:16px;color:var(--white);margin-top:4px;overflow-wrap:anywhere;line-height:1.3}
+.contact-value.big{font-size:21px;color:var(--lime);overflow-wrap:normal}
+.contact-sub{display:block;font-size:12.5px;color:var(--muted);margin-top:3px}
+.contact-arrow{color:var(--lime);flex:none;transition:transform .25s var(--ease)}
+.contact-row:hover .contact-arrow{transform:translateX(4px)}
+.contact-note{margin-top:16px;font-size:12.5px;color:var(--muted-2);line-height:1.55;border-top:1px dashed var(--line);padding-top:14px}
+.contact-note a{font-weight:700}
+/* ---------- подвал ---------- */
+.footer{position:relative;background:#070D1F;border-top:1px solid var(--line);overflow:hidden}
+.footer-grid{display:grid;grid-template-columns:1.5fr 1.1fr 1fr .7fr;gap:36px;padding:58px 0 42px}
+.footer .logo{margin-bottom:16px}
+.footer-name{font-size:14px;color:var(--muted);line-height:1.7;max-width:340px}
+.footer-director{margin-top:12px;font-size:12.5px;color:var(--muted-2)}
+.footer h4{font-family:var(--font-display);font-weight:400;font-size:13px;letter-spacing:2px;text-transform:uppercase;color:var(--lime);margin-bottom:16px}
+.footer-addr{font-size:14px;color:var(--muted);line-height:1.7}
+.footer-contact{display:flex;align-items:center;gap:10px;font-size:14.5px;font-weight:600;color:var(--text);text-decoration:none;margin-bottom:12px;transition:color .2s}
+.footer-contact:hover{color:var(--lime)}
+.footer-contact svg{color:var(--lime);flex:none}
+.footer-links a{display:block;font-size:14px;color:var(--muted);text-decoration:none;margin-bottom:10px;transition:color .2s}
+.footer-links a:hover{color:var(--lime)}
+.footer-bottom{border-top:1px solid var(--line);padding:18px 0;display:flex;justify-content:space-between;gap:12px;flex-wrap:wrap;font-size:12.5px;color:var(--muted-2)}
+/* ---------- сервисные элементы ---------- */
+#backTop{position:fixed;right:22px;bottom:22px;z-index:80;width:48px;height:48px;border-radius:14px;background:var(--lime);color:var(--night);border:none;display:grid;place-items:center;cursor:pointer;opacity:0;visibility:hidden;transform:translateY(10px);transition:.3s;box-shadow:0 10px 28px rgba(163,230,53,.4)}
+#backTop.show{opacity:1;visibility:visible;transform:none}
+#backTop:hover{transform:translateY(-3px)}
+/* ---------- появление при скролле ---------- */
+.reveal{opacity:0;transform:translateY(28px);transition:opacity .7s var(--ease),transform .7s var(--ease);transition-delay:var(--d,0s)}
+.reveal.in{opacity:1;transform:none}
+.no-js .reveal{opacity:1;transform:none}
+/* ---------- keyframes ---------- */
+@keyframes tickerMove{to{transform:translateX(-50%)}}
+@keyframes panelIn{from{opacity:0;transform:translateY(16px)}to{opacity:1;transform:none}}
+@keyframes itemIn{from{opacity:0;transform:scale(.96)}to{opacity:1;transform:none}}
+@keyframes dashMove{to{stroke-dashoffset:-28}}
+@keyframes beamPulse{from{opacity:.1}to{opacity:.24}}
+@keyframes moteFloat{0%{transform:translate(0,0);opacity:0}18%{opacity:.75}82%{opacity:.5}100%{transform:translate(16px,-70px);opacity:0}}
+@keyframes ringPulse{0%,100%{opacity:.12;transform:scale(1)}50%{opacity:.3;transform:scale(1.05)}}
+@keyframes wheelDrop{0%{transform:translateY(0);opacity:1}70%{transform:translateY(12px);opacity:0}100%{transform:translateY(0);opacity:0}}
+/* ---------- адаптивность ---------- */
+@media (max-width:1120px){
+  .main-nav{gap:18px}
+}
+@media (max-width:1024px){
+  .main-nav{display:none}
+  .burger{display:flex}
+  .cards-4{grid-template-columns:1fr 1fr}
+  .footer-grid{grid-template-columns:1fr 1fr}
+}
+@media (max-width:900px){
+  .section{padding:72px 0}
+  .coach-shared .principles{grid-template-columns:1fr 1fr}
+  .tab-panel.active{grid-template-columns:1fr}
+  .signup-grid{grid-template-columns:1fr;gap:40px}
+  .gallery-grid{grid-template-columns:1fr 1fr;grid-template-areas:none;grid-auto-rows:210px}
+  .g-a{grid-area:auto;grid-column:span 2}
+  .g-b,.g-c,.g-d{grid-area:auto}
+  .hero-shade{background:linear-gradient(90deg,rgba(7,12,30,.93) 0%,rgba(7,12,30,.78) 60%,rgba(7,12,30,.55) 100%),linear-gradient(0deg,rgba(7,12,30,.94) 0%,transparent 30%)}
+}
+@media (max-width:767px){
+  .coach-shell{max-width:520px}
+  .coach-duo{grid-template-columns:1fr;gap:20px}
+  .coach-card .portrait{max-height:420px}
+  .venues-grid{grid-template-columns:1fr;gap:20px}
+}
+@media (max-width:760px){
+  .header-cta{display:none}
+  .scroll-hint{display:none}
+  .hero{padding-bottom:110px}
+  .hero-stats{gap:22px}
+  .stat-num{font-size:32px}
+}
+@media (max-width:600px){
+  .container{padding:0 16px}
+  .cards-4{grid-template-columns:1fr}
+  .gallery-grid{grid-template-columns:1fr;grid-auto-rows:235px}
+  .g-a{grid-column:auto}
+  .principles{grid-template-columns:1fr}
+  .coach-shared .principles{grid-template-columns:1fr}
+  .contact-card{padding:22px}
+  .contact-row{padding:14px}
+  .contact-icon{width:42px;height:42px}
+  .contact-arrow{display:none}
+  .contact-value{font-size:14px}
+  .contact-value.big{font-size:17px}
+  .footer-grid{grid-template-columns:1fr;gap:28px;padding:44px 0 32px}
+  .footer-contact{min-height:44px}
+  .footer-links a{min-height:44px;display:flex;align-items:center;margin-bottom:4px}
+  .map-link{min-height:44px}
+  .m-contacts .btn{min-height:48px}
+  .lb-arrow{top:auto;bottom:16px;transform:none;width:48px;height:48px}
+  .lb-prev{left:16px}.lb-next{right:16px}
+  .lb-meta{padding:0 8px 68px}
+  #lbImg{max-height:58vh}
+  .logo-text{font-size:16px}
+  .logo-text .town{font-size:9px;letter-spacing:1.6px}
+  .logo-img{width:38px;height:38px}
+  .hero-btns .btn{width:100%;min-height:50px}
+  .tabs{width:100%;flex-direction:column;gap:8px}
+  .tab-btn{flex:none;width:100%;min-height:56px;justify-content:center;padding:12px 16px;font-size:14px}
+}
+@media (max-width:480px){
+  .section{padding:64px 0}
+  .hero h1{font-size:clamp(24px,7.2vw,32px)}
+  h2{font-size:clamp(21px,5.8vw,28px)}
+  .header-inner{gap:12px}
+  .logo{gap:10px}
+  .logo-text{font-size:15px}
+  .logo-text .town{font-size:8.5px;letter-spacing:1.3px}
+  .contact-card{padding:18px}
+  .contact-row{padding:13px 14px;gap:12px}
+  .contact-icon{width:40px;height:40px}
+  .contact-value{font-size:13.5px}
+  .contact-value.big{font-size:16px}
+  .hero-sub{font-size:15.5px}
+  .lead{font-size:15px}
+  .hero-badge{font-size:10px;letter-spacing:1.2px;padding:8px 12px}
+  .chip{font-size:12px;padding:7px 12px}
+  .lb-meta{padding:0 6px 70px}
+}
+@media (prefers-reduced-motion:reduce){
+  html{scroll-behavior:auto}
+  *,*::before,*::after{animation-duration:.01ms !important;animation-iteration-count:1 !important;transition-duration:.01ms !important}
+  .reveal{opacity:1;transform:none}
+}
+</style>
+</head>
+<body>
+<div id="progress" aria-hidden="true"></div>
+<a class="skip-link" href="#about">К содержанию</a>
+
+<!-- ================= ШАПКА ================= -->
+<header id="header">
+  <div class="container header-inner">
+    <a class="logo" href="#hero" aria-label="Футбол Междуреченский — на главную">
+      <img class="logo-img" id="logoImg" src="images/logo.jpg" alt="Логотип футбольной секции пгт Междуреченский">
+      <span class="logo-text">ФУТБОЛ<span class="sep">|</span><span class="town">МЕЖДУРЕЧЕНСКИЙ</span></span>
+    </a>
+    <nav class="main-nav" aria-label="Основная навигация">
+      <a class="nav-link" href="#about">О секции</a>
+      <a class="nav-link" href="#coach">Тренеры</a>
+      <a class="nav-link" href="#groups">Группы</a>
+      <a class="nav-link" href="#gallery">Фотогалерея</a>
+      <a class="nav-link" href="#venues">Площадки</a>
+      <a class="nav-link" href="#signup">Запись</a>
+    </nav>
+    <div class="header-actions">
+      <a href="#signup" class="btn btn-lime btn-sm header-cta">Записаться</a>
+      <button id="burgerBtn" class="burger" type="button" aria-expanded="false" aria-controls="mobileMenu" aria-label="Открыть меню"><span></span><span></span><span></span></button>
+    </div>
+  </div>
+</header>
+<div id="menuScrim" class="menu-scrim" hidden></div>
+<div id="mobileMenu" class="mobile-menu" aria-hidden="true">
+  <nav aria-label="Мобильная навигация">
+    <a class="m-link" href="#about">О секции</a>
+    <a class="m-link" href="#coach">Тренеры</a>
+    <a class="m-link" href="#groups">Группы</a>
+    <a class="m-link" href="#gallery">Фотогалерея</a>
+    <a class="m-link" href="#venues">Площадки</a>
+    <a class="m-link" href="#signup">Запись</a>
+  </nav>
+  <div class="m-contacts">
+    <a class="btn btn-lime btn-sm" href="#signup">Записаться</a>
+    <a class="btn btn-lime btn-sm" href="tel:+79991764645">
+      <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.1" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 3h4l2 5-2.5 1.5a12 12 0 0 0 6 6L16 13l5 2v4a2 2 0 0 1-2 2A16 16 0 0 1 3 5a2 2 0 0 1 2-2"/></svg>
+      Тренер: +7 (999) 176-46-45
+    </a>
+    <a class="btn btn-ghost btn-sm" href="tel:+73467735704">+7 (34677) 35-704</a>
+    <a class="btn btn-vk btn-sm" href="https://vk.com/public213221448" target="_blank" rel="noopener">ВКонтакте</a>
+  </div>
+</div>
+
+<main>
+<!-- ================= ГЛАВНЫЙ ЭКРАН ================= -->
+<section class="hero" id="hero">
+  <div class="hero-art" aria-hidden="true">
+    <svg viewBox="0 0 1440 900" preserveAspectRatio="xMidYMax slice" role="img" aria-label="">
+      <defs>
+        <linearGradient id="ha-sky" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#050A1C"/><stop offset=".62" stop-color="#0B132B"/><stop offset="1" stop-color="#123055"/></linearGradient>
+        <linearGradient id="ha-grass" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#1A7A4C"/><stop offset="1" stop-color="#0F5132"/></linearGradient>
+        <linearGradient id="ha-beam" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#FFFFFF" stop-opacity=".55"/><stop offset="1" stop-color="#FFFFFF" stop-opacity="0"/></linearGradient>
+        <radialGradient id="ha-haze" cx=".5" cy=".5" r=".5"><stop offset="0" stop-color="#BFD9FF" stop-opacity=".14"/><stop offset="1" stop-color="#BFD9FF" stop-opacity="0"/></radialGradient>
+        <radialGradient id="ha-ball" cx=".38" cy=".32" r=".9"><stop offset="0" stop-color="#FFFFFF"/><stop offset="1" stop-color="#C2CFE4"/></radialGradient>
+        <filter id="ha-glow" x="-60%" y="-60%" width="220%" height="220%"><feGaussianBlur stdDeviation="5"/></filter>
+      </defs>
+      <rect width="1440" height="900" fill="url(#ha-sky)"/>
+      <rect x="0" y="310" width="1440" height="250" fill="#0D1D40"/>
+      <path d="M160 310V560M320 310V560M480 310V560M640 310V560M800 310V560M960 310V560M1120 310V560M1280 310V560" stroke="#16264D" stroke-width="3"/>
+      <rect x="1030" y="336" width="290" height="92" rx="10" fill="#050A1C" stroke="#22335F" stroke-width="2"/>
+      <text x="1175" y="374" text-anchor="middle" font-family="Russo One, Arial Black, sans-serif" font-size="24" fill="#A3E635" letter-spacing="2">ФУТБОЛ | ФУТЗАЛ</text>
+      <text x="1175" y="404" text-anchor="middle" font-family="Inter Variable, Arial, sans-serif" font-size="14" font-weight="700" fill="#8FA3C8" letter-spacing="5">МЕЖДУРЕЧЕНСКИЙ</text>
+      <rect x="120" y="380" width="90" height="180" rx="4" fill="#0A1631" stroke="#1B2A52" stroke-width="2"/>
+      <rect x="1230" y="380" width="90" height="180" rx="4" fill="#0A1631" stroke="#1B2A52" stroke-width="2"/>
+      <line x1="0" y1="556" x2="1440" y2="556" stroke="#A3E635" stroke-width="3" opacity=".85" filter="url(#ha-glow)"/>
+      <line x1="0" y1="556" x2="1440" y2="556" stroke="#A3E635" stroke-width="1.6" opacity=".9"/>
+      <path d="M0 120L60 84L120 120L180 84L240 120L300 84L360 120L420 84L480 120L540 84L600 120L660 84L720 120L780 84L840 120L900 84L960 120L1020 84L1080 120L1140 84L1200 120L1260 84L1320 120L1380 84L1440 120" fill="none" stroke="#1B2A52" stroke-width="5"/>
+      <path d="M60 84V60M300 84V60M540 84V60M780 84V60M1020 84V60M1260 84V60M0 60H1440" stroke="#16264D" stroke-width="4"/>
+      <polygon class="beam" style="--d:0s" points="320,168 440,168 700,780 180,780" fill="url(#ha-beam)" opacity=".16"/>
+      <polygon class="beam" style="--d:2.4s" points="1000,168 1120,168 1260,780 740,780" fill="url(#ha-beam)" opacity=".16"/>
+      <g>
+        <rect x="316" y="148" width="128" height="20" rx="5" fill="#16264D" stroke="#22335F" stroke-width="2"/>
+        <circle cx="340" cy="158" r="5" fill="#FFF"/><circle cx="368" cy="158" r="5" fill="#FFF"/><circle cx="396" cy="158" r="5" fill="#FFF"/><circle cx="424" cy="158" r="5" fill="#FFF"/>
+        <rect x="996" y="148" width="128" height="20" rx="5" fill="#16264D" stroke="#22335F" stroke-width="2"/>
+        <circle cx="1020" cy="158" r="5" fill="#FFF"/><circle cx="1048" cy="158" r="5" fill="#FFF"/><circle cx="1076" cy="158" r="5" fill="#FFF"/><circle cx="1104" cy="158" r="5" fill="#FFF"/>
+        <path d="M380 148V120M1060 148V120" stroke="#22335F" stroke-width="5"/>
+      </g>
+      <polygon points="0,900 1440,900 1290,560 150,560" fill="url(#ha-grass)"/>
+      <g fill="#FFFFFF" opacity=".04">
+        <polygon points="150,560 292.5,560 180,900 0,900"/>
+        <polygon points="435,560 577.5,560 540,900 360,900"/>
+        <polygon points="720,560 862.5,560 900,900 720,900"/>
+        <polygon points="1005,560 1147.5,560 1260,900 1080,900"/>
+      </g>
+      <g stroke="#FFFFFF" fill="none" stroke-width="3">
+        <path d="M150 560H1290" opacity=".55"/>
+        <path d="M150 560L0 900M1290 560L1440 900" opacity=".4"/>
+        <path d="M720 560V900" opacity=".5"/>
+        <ellipse cx="720" cy="735" rx="175" ry="62" opacity=".55"/>
+        <path d="M196 620H452L486 838H27" opacity=".4"/>
+        <path d="M264 620Q324 578 384 620" opacity=".35"/>
+        <path d="M988 620H1244L1413 838H954" opacity=".4"/>
+        <path d="M1056 620Q1116 578 1176 620" opacity=".35"/>
+      </g>
+      <circle cx="720" cy="735" r="5" fill="#FFFFFF" opacity=".7"/>
+      <ellipse class="ring-pulse" cx="720" cy="735" rx="215" ry="76" fill="none" stroke="#A3E635" stroke-width="2" opacity=".15"/>
+      <ellipse cx="720" cy="764" rx="42" ry="11" fill="#000000" opacity=".35"/>
+      <g>
+        <circle cx="720" cy="735" r="30" fill="url(#ha-ball)" stroke="#0B132B" stroke-width="2"/>
+        <path d="M720 722l12.4 9-4.7 14.5h-15.4l-4.7-14.5z" fill="#0B132B"/>
+        <path d="M720 705v17M748.5 725.7l-16.1 5.3M737.6 759.3l-9.9-13.8M702.4 759.3l9.9-13.8M691.5 725.7l16.1 5.3" stroke="#0B132B" stroke-width="2.4"/>
+        <path d="M700 716a26 26 0 0 1 17-9" stroke="#FFFFFF" stroke-width="3" fill="none" opacity=".8" stroke-linecap="round"/>
+      </g>
+      <ellipse cx="720" cy="565" rx="780" ry="190" fill="url(#ha-haze)"/>
+      <g fill="#D9F99D">
+        <circle class="mote" style="--d:0s;--dur:9s" cx="330" cy="430" r="2.6"/>
+        <circle class="mote" style="--d:1.2s;--dur:11s" cx="430" cy="380" r="2.2"/>
+        <circle class="mote" style="--d:2.6s;--dur:10s" cx="530" cy="320" r="2.8"/>
+        <circle class="mote" style="--d:.6s;--dur:12s" cx="910" cy="360" r="2.4"/>
+        <circle class="mote" style="--d:3.4s;--dur:9.5s" cx="1030" cy="310" r="2.8"/>
+        <circle class="mote" style="--d:1.8s;--dur:10.5s" cx="1130" cy="430" r="2.2"/>
+        <circle class="mote" style="--d:4.2s;--dur:12s" cx="650" cy="270" r="2.4"/>
+        <circle class="mote" style="--d:2.2s;--dur:8.5s" cx="800" cy="330" r="2"/>
+        <circle class="mote" style="--d:5s;--dur:11s" cx="270" cy="520" r="2.4"/>
+        <circle class="mote" style="--d:3s;--dur:10s" cx="1190" cy="520" r="2.6"/>
+      </g>
+      <g>
+        <path d="M1288 560V520" stroke="#C7D3EE" stroke-width="3"/>
+        <path d="M1288 520l26 8-26 8z" fill="#A3E635"/>
+      </g>
+    </svg>
+  </div>
+  <div class="hero-shade" aria-hidden="true"></div>
+  <div class="container hero-content">
+    <span class="hero-badge reveal">МБУ ДО РСШ им. И.В. Пахтышева · Кондинский район · ХМАО — Югра</span>
+    <h1 class="reveal" style="--d:.08s">Секция <span class="accent">футбола и мини-футбола</span> в пгт Междуреченский</h1>
+    <p class="hero-sub reveal" style="--d:.16s">Тренировки для детей и подростков на базе МБУ ДО «Районная спортивная школа имени И.В. Пахтышева» под руководством тренеров-преподавателей <strong>Петра Владимировича Очагова</strong> и <strong>Александра Николаевича Калигина</strong>. Программа спортивной подготовки по мини-футболу (футзалу) и футболу.</p>
+    <div class="hero-btns reveal" style="--d:.24s">
+      <a href="#signup" class="btn btn-lime">Записаться на тренировку
+        <svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg>
+      </a>
+      <a href="https://vk.com/public213221448" target="_blank" rel="noopener" class="btn btn-ghost">
+        <svg width="18" height="18" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12.8 17.2c-5.4 0-8.5-3.7-8.6-9.9h2.7c.1 4.6 2.1 6.5 3.7 6.9V7.3h2.6v3.9c1.6-.2 3.2-1.9 3.8-3.9h2.6c-.4 2.5-2.2 4.2-3.4 4.9 1.2.6 3.2 2.1 4 5h-2.9c-.6-1.9-2.1-3.4-4.1-3.6v3.6z"/></svg>
+        Сообщество ВКонтакте
+      </a>
+    </div>
+    <div class="hero-chips reveal" style="--d:.32s">
+      <span class="chip"><svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 10c0 6-8 12-8 12s-8-6-8-12a8 8 0 0 1 16 0Z"/><circle cx="12" cy="10" r="3"/></svg>Крытый зал · ул. Ленина, 6А</span>
+      <span class="chip"><svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 22V4"/><path d="M4 4h14l-3 4 3 4H4"/></svg>Стадион «Юность»</span>
+      <span class="chip"><svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="8.5" cy="8" r="3.2"/><circle cx="16.5" cy="9.5" r="2.6"/><path d="M2.5 20c0-3.4 2.7-5.5 6-5.5s6 2.1 6 5.5M14.5 15.6c.9-.6 2-1 3.2-1 2.4 0 4.3 1.6 4.3 4.4"/></svg>Тренеры — Очагов П.В., Калигин А.Н.</span>
+    </div>
+    <div class="hero-stats reveal" style="--d:.4s" id="heroStats">
+      <div class="stat"><div class="stat-num" data-count="3">0</div><div class="stat-label">возрастные группы</div></div>
+      <div class="stat"><div class="stat-num" data-count="2">0</div><div class="stat-label">площадки для тренировок</div></div>
+      <div class="stat"><div class="stat-num" data-count="12">0</div><div class="stat-label">месяцев футбола в году</div></div>
+    </div>
+  </div>
+  <div class="scroll-hint" aria-hidden="true"><span class="mouse"><span class="wheel"></span></span></div>
+  <div class="ticker-wrap" aria-hidden="true">
+    <div class="ticker"><div class="ticker-track" id="tickerTrack">
+      <span class="tk">ФУТБОЛ</span><svg class="tk-ball" viewBox="0 0 24 24"><circle cx="12" cy="12" r="10" fill="#0B132B"/><path d="M12 7.4l4.4 3.2-1.7 5.2H9.3l-1.7-5.2z" fill="#A3E635"/></svg>
+      <span class="tk">МИНИ-ФУТБОЛ · ФУТЗАЛ</span><svg class="tk-ball" viewBox="0 0 24 24"><circle cx="12" cy="12" r="10" fill="#0B132B"/><path d="M12 7.4l4.4 3.2-1.7 5.2H9.3l-1.7-5.2z" fill="#A3E635"/></svg>
+      <span class="tk">МЕЖДУРЕЧЕНСКИЙ</span><svg class="tk-ball" viewBox="0 0 24 24"><circle cx="12" cy="12" r="10" fill="#0B132B"/><path d="M12 7.4l4.4 3.2-1.7 5.2H9.3l-1.7-5.2z" fill="#A3E635"/></svg>
+      <span class="tk">РСШ ИМ. И.В. ПАХТЫШЕВА</span><svg class="tk-ball" viewBox="0 0 24 24"><circle cx="12" cy="12" r="10" fill="#0B132B"/><path d="M12 7.4l4.4 3.2-1.7 5.2H9.3l-1.7-5.2z" fill="#A3E635"/></svg>
+      <span class="tk">КОНДИНСКИЙ РАЙОН · ХМАО — ЮГРА</span><svg class="tk-ball" viewBox="0 0 24 24"><circle cx="12" cy="12" r="10" fill="#0B132B"/><path d="M12 7.4l4.4 3.2-1.7 5.2H9.3l-1.7-5.2z" fill="#A3E635"/></svg>
+      <span class="tk">ТРЕНИРОВКИ КРУГЛЫЙ ГОД</span><svg class="tk-ball" viewBox="0 0 24 24"><circle cx="12" cy="12" r="10" fill="#0B132B"/><path d="M12 7.4l4.4 3.2-1.7 5.2H9.3l-1.7-5.2z" fill="#A3E635"/></svg>
+    </div></div>
+  </div>
+</section>
+
+<!-- ================= О СЕКЦИИ ================= -->
+<section id="about" class="section">
+  <svg class="pitch-decor" style="top:-40px;right:-60px;width:520px;height:420px" viewBox="0 0 520 420" aria-hidden="true"><g fill="none" stroke="currentColor" stroke-width="2"><rect x="60" y="40" width="400" height="340" rx="4"/><rect x="160" y="40" width="200" height="130"/><rect x="210" y="40" width="100" height="55"/><path d="M210 170Q260 215 310 170"/><circle cx="260" cy="118" r="4" fill="currentColor"/></g></svg>
+  <div class="container">
+    <div class="section-head reveal">
+      <span class="kicker">О секции</span>
+      <h2>Секция, где растут футболисты</h2>
+      <p class="lead">Официальное направление спортивной подготовки по мини-футболу (футзалу) и футболу при районной спортшколе — для детей и подростков пгт Междуреченский.</p>
+    </div>
+    <div class="cards-4">
+      <article class="card reveal" style="--d:0s">
+        <span class="card-num">01</span>
+        <div class="card-icon"><svg width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 2l8 3v6c0 5-3.5 8.5-8 11-4.5-2.5-8-6-8-11V5z"/><path d="M8.5 12l2.4 2.4L15.5 9.5"/></svg></div>
+        <h3>Официальная программа</h3>
+        <p>Спортивная подготовка по мини-футболу (футзалу) и футболу на базе МБУ ДО РСШ им. И.В. Пахтышева — системные занятия по программе спортшколы, а не просто «погонять мяч».</p>
+      </article>
+      <article class="card reveal" style="--d:.08s">
+        <span class="card-num">02</span>
+        <div class="card-icon"><svg width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="5" width="18" height="16" rx="3"/><path d="M8 3v4M16 3v4M3 10h18"/><circle cx="12" cy="15.5" r="2.6"/></svg></div>
+        <h3>Тренировки круглый год</h3>
+        <p>В холодное время года — тёплый зал спортивного комплекса на ул. Ленина, 6А. В тёплое — открытое поле стадиона «Юность». Сезон не заканчивается никогда.</p>
+      </article>
+      <article class="card reveal" style="--d:.16s">
+        <span class="card-num">03</span>
+        <div class="card-icon"><svg width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="9"/><circle cx="12" cy="12" r="4.5"/><path d="M12 3v4.5M12 16.5V21M3 12h4.5M16.5 12H21"/></svg></div>
+        <h3>Техника и физика</h3>
+        <p>Работаем над техникой владения мячом, координацией и выносливостью: пас, приём, удар, движение без мяча — и всё это в связке с игровым мышлением.</p>
+      </article>
+      <article class="card reveal" style="--d:.24s">
+        <span class="card-num">04</span>
+        <div class="card-icon"><svg width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="8.5" cy="8" r="3.2"/><circle cx="16.5" cy="9.5" r="2.6"/><path d="M2.5 20c0-3.4 2.7-5.5 6-5.5s6 2.1 6 5.5M14.5 15.6c.9-.6 2-1 3.2-1 2.4 0 4.3 1.6 4.3 4.4"/></svg></div>
+        <h3>Команда и наставник</h3>
+        <p>Дружный коллектив и опытный наставник: учим поддерживать друг друга, побеждать достойно и не сдаваться после ошибок — на площадке и в жизни.</p>
+      </article>
+    </div>
+  </div>
+</section>
+
+<!-- ================= ТРЕНЕРСКИЙ ШТАБ ================= -->
+<section id="coach" class="section section-green">
+  <svg class="pitch-decor" style="top:0;left:50%;transform:translateX(-50%);width:900px;height:100%" viewBox="0 0 900 600" preserveAspectRatio="xMidYMid slice" aria-hidden="true"><g fill="none" stroke="currentColor" stroke-width="2"><path d="M450 0V600"/><circle cx="450" cy="300" r="130"/><circle cx="450" cy="300" r="5" fill="currentColor"/></g></svg>
+  <div class="container">
+    <div class="coach-shell">
+      <div class="section-head reveal">
+        <span class="kicker">Тренерский штаб</span>
+        <h2>Два наставника — одна школа футбола</h2>
+        <p class="lead">Секцию футбола и мини-футбола ведут два тренера-преподавателя спортшколы: от первых касаний мяча у младших групп — до тактических схем и матчей у старших.</p>
+      </div>
+      <div class="coach-duo">
+        <article class="coach-card reveal" style="--d:.06s">
+          <div class="portrait" id="coachWrap">
+            <!-- Портрет: положите файл images/coach.jpg рядом с index.html —
+                 он подхватится автоматически. Пока файла нет, показывается фирменная SVG-заглушка. -->
+            <img id="coachImg" src="images/coach.jpg" alt="Очагов Петр Владимирович — тренер-преподаватель">
+            <div class="portrait-label"><strong>Очагов П.В.</strong>тренер-преподаватель · футбол и мини-футбол</div>
+          </div>
+          <div class="coach-card-body">
+            <h3>Очагов Петр Владимирович</h3>
+            <span class="coach-role">Тренер-преподаватель · футбол и мини-футбол</span>
+            <p>Пётр Владимирович ведёт секцию футбола и мини-футбола в РСШ им. И.В. Пахтышева: от первых касаний мяча у младших групп — до тактических схем и игровых тренировок у старших. В основе подхода — техника владения мячом и удовольствие от игры: каждое занятие развивает игрока физически и учит думать на площадке быстрее.</p>
+          </div>
+        </article>
+        <article class="coach-card reveal" style="--d:.14s">
+          <div class="portrait">
+            <!-- Портрет: положите файл images/coach2.jpg рядом с index.html —
+                 он подхватится автоматически. Пока файла нет, показывается фирменная SVG-заглушка. -->
+            <img id="coach2Img" src="images/coach2.jpg" alt="Калигин Александр Николаевич — тренер-преподаватель">
+            <div class="portrait-label"><strong>Калигин А.Н.</strong>тренер-преподаватель · футбол и мини-футбол</div>
+          </div>
+          <div class="coach-card-body">
+            <h3>Калигин Александр Николаевич</h3>
+            <span class="coach-role">Тренер-преподаватель · футбол и мини-футбол</span>
+            <p>Александр Николаевич делает акцент на игровой дисциплине, выносливости и тактическом мышлении. На тренировках он выстраивает командную игру: учит держать позицию, слышать партнёров и отвечать за общий результат — от разминки до двусторонних матчей.</p>
+          </div>
+        </article>
+      </div>
+      <div class="coach-shared">
+        <div class="principles reveal" style="--d:0s">
+          <div class="principle"><svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 12.5l5 5L20 6.5"/></svg>Техника прежде всего</div>
+          <div class="principle"><svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 12.5l5 5L20 6.5"/></svg>Дисциплина и уважение</div>
+          <div class="principle"><svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 12.5l5 5L20 6.5"/></svg>Игровое мышление</div>
+          <div class="principle"><svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 12.5l5 5L20 6.5"/></svg>Команда — одна семья</div>
+        </div>
+        <div class="director reveal" style="--d:.08s">
+          <span class="director-avatar">СД</span>
+          <div><strong>Сафронов Дмитрий Викторович</strong><span>директор МБУ ДО РСШ им. И.В. Пахтышева</span></div>
+        </div>
+        <div class="coach-cta reveal" style="--d:.16s">
+          <a class="btn btn-lime btn-sm" href="tel:+73467735704">
+            <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.1" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 3h4l2 5-2.5 1.5a12 12 0 0 0 6 6L16 13l5 2v4a2 2 0 0 1-2 2A16 16 0 0 1 3 5a2 2 0 0 1 2-2"/></svg>
+            Задать вопрос: +7 (34677) 35-704
+          </a>
+          <a class="btn btn-ghost btn-sm" href="https://vk.com/public213221448" target="_blank" rel="noopener">Написать в группу ВК</a>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ================= ВОЗРАСТНЫЕ ГРУППЫ ================= -->
+<section id="groups" class="section">
+  <svg class="pitch-decor" style="bottom:-140px;left:-140px;width:560px;height:560px" viewBox="0 0 560 560" aria-hidden="true"><g fill="none" stroke="currentColor" stroke-width="2"><circle cx="280" cy="280" r="200"/><circle cx="280" cy="280" r="6" fill="currentColor"/><path d="M80 280H480"/></g></svg>
+  <div class="container">
+    <div class="section-head reveal">
+      <span class="kicker">Возрастные группы</span>
+      <h2>Три ступени подготовки</h2>
+      <p class="lead">От первых касаний мяча — до тактических схем и матчей. Переключайте вкладки: у каждой группы свои задачи и формат занятий.</p>
+    </div>
+    <div class="tabs reveal" role="tablist" aria-label="Возрастные группы" id="groupsTabs">
+      <button class="tab-btn active" id="tab-young" type="button" role="tab" aria-selected="true" aria-controls="panel-young" data-panel="panel-young">Младшая группа<small>Старт · игра</small></button>
+      <button class="tab-btn" id="tab-mid" type="button" role="tab" aria-selected="false" aria-controls="panel-mid" data-panel="panel-mid" tabindex="-1">Средняя группа<small>Развитие · техника</small></button>
+      <button class="tab-btn" id="tab-senior" type="button" role="tab" aria-selected="false" aria-controls="panel-senior" data-panel="panel-senior" tabindex="-1">Старшая группа<small>Игра · результат</small></button>
+    </div>
+
+    <div class="tab-panel active" id="panel-young" role="tabpanel" aria-labelledby="tab-young">
+      <div>
+        <h3>Первые касания мяча</h3>
+        <p>Базовая техника владения мячом, координация и ловкость. Подвижные игры с мячом, эстафеты и весёлые задания — влюбляем в футбол с первого занятия.</p>
+        <ul class="skills">
+          <li><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 12.5l5 5L20 6.5"/></svg>Ведение мяча и остановки подошвой</li>
+          <li><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 12.5l5 5L20 6.5"/></svg>Координация, ловкость, баланс</li>
+          <li><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 12.5l5 5L20 6.5"/></svg>Подвижные игры с мячом и эстафеты</li>
+          <li><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 12.5l5 5L20 6.5"/></svg>Первые упражнения в парах</li>
+        </ul>
+        <div class="panel-tags"><span class="panel-tag">Игровой формат</span><span class="panel-tag">Много движения</span><span class="panel-tag">Мяч — каждому</span></div>
+      </div>
+      <div class="drill">
+        <svg viewBox="0 0 360 230" aria-hidden="true">
+          <defs><marker id="d1-ar" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0L10 5L0 10z" fill="#A3E635"/></marker></defs>
+          <rect x="8" y="8" width="344" height="214" rx="10" fill="#0F5132" opacity=".38" stroke="rgba(255,255,255,.3)" stroke-width="1.5"/>
+          <rect x="60" y="8" width="52" height="214" fill="#FFFFFF" opacity=".03"/><rect x="164" y="8" width="52" height="214" fill="#FFFFFF" opacity=".03"/><rect x="268" y="8" width="52" height="214" fill="#FFFFFF" opacity=".03"/>
+          <path d="M180 8V222" stroke="rgba(255,255,255,.25)" stroke-width="1.5"/><circle cx="180" cy="115" r="26" fill="none" stroke="rgba(255,255,255,.25)" stroke-width="1.5"/>
+          <rect x="348" y="86" width="6" height="58" fill="none" stroke="rgba(255,255,255,.5)" stroke-width="2"/>
+          <g fill="#F2C14E"><path d="M72 168h16l-8-16z"/><path d="M122 88h16l-8-16z"/><path d="M172 168h16l-8-16z"/><path d="M222 88h16l-8-16z"/><path d="M272 168h16l-8-16z"/></g>
+          <path class="flow" d="M46 176L80 152L130 92L180 152L230 92L280 152L336 112" fill="none" stroke="#A3E635" stroke-width="2.5" marker-end="url(#d1-ar)"/>
+          <circle cx="46" cy="176" r="7" fill="#FFFFFF"/><path d="M46 172.5l3.3 2.4-1.3 3.9h-4l-1.3-3.9z" fill="#0B132B"/>
+          <text x="46" y="200" text-anchor="middle" font-size="10" fill="#A9B6D8" font-family="Inter Variable, Arial, sans-serif">старт</text>
+          <text x="330" y="96" text-anchor="middle" font-size="10" fill="#A9B6D8" font-family="Inter Variable, Arial, sans-serif">удар</text>
+        </svg>
+        <div class="drill-legend"><span><i style="background:#F2C14E"></i>фишки</span><span><i style="background:#A3E635"></i>маршрут мяча</span></div>
+        <p class="drill-cap">Иллюстрация упражнения: «змейка» с ведением и ударом по воротам</p>
+      </div>
+    </div>
+
+    <div class="tab-panel" id="panel-mid" role="tabpanel" aria-labelledby="tab-mid" hidden>
+      <div>
+        <h3>Пас, удар, взаимодействие</h3>
+        <p>Тактика мини-футбола: открывания, страховка, работа в связках. Оттачиваем технику паса и удара, учимся слышать партнёров и держать структуру игры.</p>
+        <ul class="skills">
+          <li><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 12.5l5 5L20 6.5"/></svg>Точный пас и приём в движении</li>
+          <li><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 12.5l5 5L20 6.5"/></svg>Удар по воротам с обеих ног</li>
+          <li><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 12.5l5 5L20 6.5"/></svg>Работа в связках и тройках</li>
+          <li><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 12.5l5 5L20 6.5"/></svg>Основы тактики футзала: «пас — открылся»</li>
+        </ul>
+        <div class="panel-tags"><span class="panel-tag">Треугольники</span><span class="panel-tag">Скорость паса</span><span class="panel-tag">Страхование</span></div>
+      </div>
+      <div class="drill">
+        <svg viewBox="0 0 360 230" aria-hidden="true">
+          <defs>
+            <marker id="d2-ar" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0L10 5L0 10z" fill="#A3E635"/></marker>
+            <marker id="d2-ai" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0L10 5L0 10z" fill="#4CC3FF"/></marker>
+          </defs>
+          <rect x="8" y="8" width="344" height="214" rx="10" fill="#0F5132" opacity=".38" stroke="rgba(255,255,255,.3)" stroke-width="1.5"/>
+          <rect x="60" y="8" width="52" height="214" fill="#FFFFFF" opacity=".03"/><rect x="164" y="8" width="52" height="214" fill="#FFFFFF" opacity=".03"/><rect x="268" y="8" width="52" height="214" fill="#FFFFFF" opacity=".03"/>
+          <path d="M180 8V222" stroke="rgba(255,255,255,.25)" stroke-width="1.5"/><circle cx="180" cy="115" r="26" fill="none" stroke="rgba(255,255,255,.25)" stroke-width="1.5"/>
+          <circle cx="180" cy="98" r="11" fill="#33415E" stroke="rgba(255,255,255,.35)" stroke-width="1.5"/>
+          <circle cx="228" cy="148" r="11" fill="#33415E" stroke="rgba(255,255,255,.35)" stroke-width="1.5"/>
+          <path class="flow" d="M106 150L168 72" fill="none" stroke="#A3E635" stroke-width="2.5" marker-end="url(#d2-ar)"/>
+          <path class="flow" d="M192 66L254 146" fill="none" stroke="#A3E635" stroke-width="2.5" marker-end="url(#d2-ar)"/>
+          <path class="flow" d="M252 168Q180 200 108 168" fill="none" stroke="#A3E635" stroke-width="2.5" marker-end="url(#d2-ar)"/>
+          <path class="flow-slow" d="M156 128A30 30 0 1 1 204 128" fill="none" stroke="#4CC3FF" stroke-width="2" marker-end="url(#d2-ai)"/>
+          <g font-family="Russo One, Arial, sans-serif" font-size="11" text-anchor="middle">
+            <circle cx="95" cy="160" r="12" fill="#A3E635"/><text x="95" y="164.5" fill="#0B132B">2</text>
+            <circle cx="180" cy="58" r="12" fill="#A3E635"/><text x="180" y="62.5" fill="#0B132B">3</text>
+            <circle cx="265" cy="158" r="12" fill="#A3E635"/><text x="265" y="162.5" fill="#0B132B">4</text>
+          </g>
+          <circle cx="108" cy="170" r="6" fill="#FFFFFF"/><path d="M108 167l2.8 2-1.1 3.4h-3.4l-1.1-3.4z" fill="#0B132B"/>
+        </svg>
+        <div class="drill-legend"><span><i style="background:#A3E635"></i>наши игроки</span><span><i style="background:#33415E"></i>соперник</span><span><i style="background:#4CC3FF"></i>ротация</span></div>
+        <p class="drill-cap">Иллюстрация упражнения: «треугольник» — пас и смена позиции</p>
+      </div>
+    </div>
+
+    <div class="tab-panel" id="panel-senior" role="tabpanel" aria-labelledby="tab-senior" hidden>
+      <div>
+        <h3>Играем на результат</h3>
+        <p>Серьёзная физическая подготовка, тактические схемы и игровые тренировки. Скорость, выносливость, прессинг и переходные фазы — готовимся к матчам и турнирам.</p>
+        <ul class="skills">
+          <li><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 12.5l5 5L20 6.5"/></svg>Физическая подготовка: скорость и выносливость</li>
+          <li><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 12.5l5 5L20 6.5"/></svg>Тактические схемы и перестроения</li>
+          <li><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 12.5l5 5L20 6.5"/></svg>Игровые тренировки и двусторонние матчи</li>
+          <li><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 12.5l5 5L20 6.5"/></svg>Прессинг и быстрые переходы в атаку</li>
+        </ul>
+        <div class="panel-tags"><span class="panel-tag">Схема 1-2-1</span><span class="panel-tag">Прессинг</span><span class="panel-tag">Турниры</span></div>
+      </div>
+      <div class="drill">
+        <svg viewBox="0 0 360 230" aria-hidden="true">
+          <defs>
+            <marker id="d3-ar" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0L10 5L0 10z" fill="#A3E635"/></marker>
+            <marker id="d3-ai" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0L10 5L0 10z" fill="#4CC3FF"/></marker>
+            <marker id="d3-ag" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0L10 5L0 10z" fill="#F2C14E"/></marker>
+          </defs>
+          <rect x="8" y="8" width="344" height="214" rx="10" fill="#0F5132" opacity=".38" stroke="rgba(255,255,255,.3)" stroke-width="1.5"/>
+          <rect x="60" y="8" width="52" height="214" fill="#FFFFFF" opacity=".03"/><rect x="164" y="8" width="52" height="214" fill="#FFFFFF" opacity=".03"/><rect x="268" y="8" width="52" height="214" fill="#FFFFFF" opacity=".03"/>
+          <rect x="348" y="86" width="6" height="58" fill="none" stroke="rgba(255,255,255,.5)" stroke-width="2"/>
+          <rect x="6" y="86" width="6" height="58" fill="none" stroke="rgba(255,255,255,.3)" stroke-width="2"/>
+          <g fill="#33415E" stroke="rgba(255,255,255,.35)" stroke-width="1.5"><circle cx="170" cy="90" r="10"/><circle cx="170" cy="152" r="10"/><circle cx="252" cy="112" r="10"/><circle cx="300" cy="142" r="10"/></g>
+          <path class="flow" d="M136 162L194 124" fill="none" stroke="#A3E635" stroke-width="2.5" marker-end="url(#d3-ar)"/>
+          <path class="flow" d="M216 108L272 78" fill="none" stroke="#A3E635" stroke-width="2.5" marker-end="url(#d3-ar)"/>
+          <path class="flow-slow" d="M214 124Q252 156 288 158" fill="none" stroke="#4CC3FF" stroke-width="2" marker-end="url(#d3-ai)"/>
+          <path class="flow" d="M294 62L342 96" fill="none" stroke="#F2C14E" stroke-width="2.5" marker-end="url(#d3-ag)"/>
+          <g font-family="Russo One, Arial, sans-serif" font-size="10.5" text-anchor="middle">
+            <circle cx="52" cy="115" r="12" fill="#EAF0FF"/><text x="52" y="119.5" fill="#0B132B">1</text>
+            <circle cx="125" cy="60" r="12" fill="#A3E635"/><text x="125" y="64.5" fill="#0B132B">4</text>
+            <circle cx="125" cy="170" r="12" fill="#A3E635"/><text x="125" y="174.5" fill="#0B132B">7</text>
+            <circle cx="205" cy="115" r="12" fill="#A3E635"/><text x="205" y="119.5" fill="#0B132B">10</text>
+            <circle cx="283" cy="70" r="12" fill="#A3E635"/><text x="283" y="74.5" fill="#0B132B">9</text>
+          </g>
+          <circle cx="138" cy="178" r="6" fill="#FFFFFF"/><path d="M138 175l2.8 2-1.1 3.4h-3.4l-1.1-3.4z" fill="#0B132B"/>
+        </svg>
+        <div class="drill-legend"><span><i style="background:#A3E635"></i>атака 1-2-1</span><span><i style="background:#4CC3FF"></i>рывок без мяча</span><span><i style="background:#F2C14E"></i>удар</span></div>
+        <p class="drill-cap">Иллюстрация схемы: розыгрыш с выводом на завершение</p>
+      </div>
+    </div>
+
+    <div class="note reveal">
+      <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M12 8h.01M12 11.5V16"/></svg>
+      <p>Актуальное расписание занятий и набор по возрастам уточняйте у тренеров Очагова П.В. и Калигина А.Н.: телефон спортшколы <a href="tel:+73467735704">+7 (34677) 35-704</a>, личный номер Очагова П.В. <a href="tel:+79991764645">+7 (999) 176-46-45</a> — или в <a href="https://vk.com/public213221448" target="_blank" rel="noopener">официальной группе ВКонтакте</a>.</p>
+    </div>
+  </div>
+</section>
+
+<!-- ================= ФОТОГАЛЕРЕЯ =================
+     Фотографии подключаются напрямую из папки images/ рядом с index.html:
+       images/logo.jpg — логотип клуба (шапка, подвал, фавикон);
+       images/photo1.jpg — патриотическая встреча воспитанников секции с наставником;
+       images/photo2.jpg — летний турнир: команда в жёлтых манишках с медалями, кубком и подарками;
+       images/photo3.jpg — команда мини-футбола в сине-фиолетовой форме в зале (выезд, г. Советский);
+       images/photo4.jpg — победители турнира с кубком и грамотой у ворот.
+     Портреты тренеров — images/coach.jpg (Очагов П.В.) и images/coach2.jpg (Калигин А.Н.),
+     площадки — images/hall.jpg и images/stadium.jpg.
+     Пока файла нет, вместо него автоматически показывается фирменная SVG-иллюстрация (резервный обработчик onerror). -->
+<section id="gallery" class="section section-alt">
+  <div class="container">
+    <div class="section-head reveal">
+      <span class="kicker">Фотогалерея</span>
+      <h2>Будни и тренировки секции</h2>
+      <p class="lead">Турниры, награждения, выезды и жизнь команды. Кликните по снимку — откроется крупный просмотр со стрелками «Вперёд / Назад».</p>
+    </div>
+    <div class="gallery-grid reveal" id="galleryGrid" aria-label="Фотографии секции"></div>
+    <noscript><p style="color:#F4DFAE;margin-top:16px">Включите JavaScript, чтобы открыть просмотр фотографий.</p></noscript>
+  </div>
+</section>
+
+<!-- ================= ПЛОЩАДКИ =================
+     Реальные фото площадок: images/hall.jpg (зал спорткомплекса) и images/stadium.jpg (стадион «Юность»).
+     Если файлов пока нет, карточки автоматически показывают фирменные SVG-иллюстрации. -->
+<section id="venues" class="section section-green">
+  <div class="container">
+    <div class="section-head reveal">
+      <span class="kicker">Наши площадки</span>
+      <h2>Две площадки — сезон без пауз</h2>
+      <p class="lead">Зимой мяч стучит по паркету спорткомплекса, летом — по газону «Юности». Обе площадки в пгт Междуреченский.</p>
+    </div>
+    <div class="venues-grid">
+      <article class="venue-card reveal" style="--d:0s">
+        <div class="venue-art">
+          <img id="hallImg" src="images/hall.jpg" alt="Тренировочный зал спортивного комплекса РСШ им. И.В. Пахтышева" loading="lazy" decoding="async" style="object-fit:cover;width:100%;height:100%">
+        </div>
+        <div class="venue-body">
+          <span class="venue-tag">Крытый зал · круглый год</span>
+          <h3>Спортивный комплекс РСШ им. И.В. Пахтышева</h3>
+          <p class="venue-addr"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 10c0 6-8 12-8 12s-8-6-8-12a8 8 0 0 1 16 0Z"/><circle cx="12" cy="10" r="3"/></svg>628200, ХМАО — Югра, Кондинский район, пгт Междуреченский, ул. Ленина, зд. 6А</p>
+          <ul class="venue-feats">
+            <li><svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 12.5l5 5L20 6.5"/></svg>Тёплый крытый зал для тренировок в холодное время года</li>
+            <li><svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 12.5l5 5L20 6.5"/></svg>Занятия по мини-футболу (футзалу) и общая подготовка</li>
+          </ul>
+          <div class="venue-actions">
+            <a class="btn btn-ghost btn-sm" href="tel:+73467735704">Позвонить</a>
+            <a class="map-link" href="https://yandex.ru/maps/?text=%D0%9C%D0%B5%D0%B6%D0%B4%D1%83%D1%80%D0%B5%D1%87%D0%B5%D0%BD%D1%81%D0%BA%D0%B8%D0%B9%20%D0%9B%D0%B5%D0%BD%D0%B8%D0%BD%D0%B0%206%D0%90" target="_blank" rel="noopener">Открыть в Яндекс.Картах
+              <svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M7 17L17 7M9 7h8v8"/></svg></a>
+          </div>
+        </div>
+      </article>
+      <article class="venue-card reveal" style="--d:.1s">
+        <div class="venue-art">
+          <img id="stadiumImg" src="images/stadium.jpg" alt="Стадион «Юность» в пгт Междуреченский" loading="lazy" decoding="async" style="object-fit:cover;width:100%;height:100%">
+        </div>
+        <div class="venue-body">
+          <span class="venue-tag">Открытое поле · тёплый сезон</span>
+          <h3>Стадион «Юность»</h3>
+          <p class="venue-addr"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 10c0 6-8 12-8 12s-8-6-8-12a8 8 0 0 1 16 0Z"/><circle cx="12" cy="10" r="3"/></svg>пгт Междуреченский, Кондинский район, ХМАО — Югра</p>
+          <ul class="venue-feats">
+            <li><svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 12.5l5 5L20 6.5"/></svg>Открытое поле для занятий в тёплое время года</li>
+            <li><svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 12.5l5 5L20 6.5"/></svg>Игровые тренировки и матчи на свежем воздухе</li>
+          </ul>
+          <div class="venue-actions">
+            <a class="btn btn-ghost btn-sm" href="tel:+73467735704">Позвонить</a>
+            <a class="map-link" href="https://yandex.ru/maps/?text=%D0%9C%D0%B5%D0%B6%D0%B4%D1%83%D1%80%D0%B5%D1%87%D0%B5%D0%BD%D1%81%D0%BA%D0%B8%D0%B9%20%D1%81%D1%82%D0%B0%D0%B4%D0%B8%D0%BE%D0%BD%20%D0%AE%D0%BD%D0%BE%D1%81%D1%82%D1%8C" target="_blank" rel="noopener">Открыть в Яндекс.Картах
+              <svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M7 17L17 7M9 7h8v8"/></svg></a>
+          </div>
+        </div>
+      </article>
+    </div>
+  </div>
+</section>
+
+<!-- ================= КАК ЗАПИСАТЬСЯ ================= -->
+<section id="signup" class="section">
+  <svg class="pitch-decor" style="top:50%;left:-180px;transform:translateY(-50%);width:640px;height:640px" viewBox="0 0 640 640" aria-hidden="true"><g fill="none" stroke="currentColor" stroke-width="2"><circle cx="320" cy="320" r="240"/><circle cx="320" cy="320" r="7" fill="currentColor"/><path d="M80 320H560"/></g></svg>
+  <div class="container">
+    <div class="section-head reveal">
+      <span class="kicker">Запись</span>
+      <h2>Как записаться на тренировку</h2>
+      <p class="lead">Никаких анкет и форм — просто свяжитесь с нами напрямую. Тренер ответит на вопросы, подберёт группу по возрасту и пригласит на пробное занятие.</p>
+    </div>
+    <div class="signup-grid">
+      <div class="signup-left reveal" style="--d:.06s">
+        <h3>Три шага — и вы на поле</h3>
+        <ol class="steps">
+          <li>Позвоните или напишите нам: назовите имя ребёнка, возраст и опыт занятий.</li>
+          <li>Тренер подберёт группу, подскажет расписание, форму и площадку.</li>
+          <li>Приходите на пробную тренировку со спортивной формой и сменной обувью.</li>
+        </ol>
+        <div class="medical">
+          <svg width="19" height="19" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 3l10 18H2z"/><path d="M12 10v4M12 17.5h.01"/></svg>
+          <p>Для зачисления в спортивную школу потребуется медицинская справка об отсутствии противопоказаний к занятиям спортом.</p>
+        </div>
+      </div>
+      <div class="contact-card reveal" style="--d:.12s">
+        <h3>Прямая связь с секцией</h3>
+        <p class="contact-lead">Выберите удобный способ — личный номер тренера, телефон спортшколы, почта или сообщения сообщества ВКонтакте.</p>
+        <div class="contact-list">
+          <a class="contact-row coach" href="tel:+79991764645">
+            <span class="contact-icon"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="8" r="4"/><path d="M4 21c0-4 3.6-6.5 8-6.5s8 2.5 8 6.5"/></svg></span>
+            <span class="contact-text">
+              <span class="contact-label">Тренер · Очагов Петр Владимирович</span>
+              <span class="contact-value big">+7 (999) 176-46-45</span>
+              <span class="contact-sub">Личный номер тренера по вопросам набора и расписания</span>
+            </span>
+            <span class="contact-arrow"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></span>
+          </a>
+          <a class="contact-row" href="tel:+73467735704">
+            <span class="contact-icon"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 3h4l2 5-2.5 1.5a12 12 0 0 0 6 6L16 13l5 2v4a2 2 0 0 1-2 2A16 16 0 0 1 3 5a2 2 0 0 1 2-2"/></svg></span>
+            <span class="contact-text">
+              <span class="contact-label">Телефон спортшколы · справки и запись</span>
+              <span class="contact-value big">+7 (34677) 35-704</span>
+              <span class="contact-sub">Спортшкола · тренеры Очагов П.В., Калигин А.Н.</span>
+            </span>
+            <span class="contact-arrow"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></span>
+          </a>
+          <a class="contact-row" href="mailto:rduch86@admkonda.ru">
+            <span class="contact-icon"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="5" width="18" height="14" rx="3"/><path d="M3.5 7l8.5 6 8.5-6"/></svg></span>
+            <span class="contact-text">
+              <span class="contact-label">Электронная почта</span>
+              <span class="contact-value">rduch86@admkonda.ru</span>
+              <span class="contact-sub">Официальный адрес спортшколы</span>
+            </span>
+            <span class="contact-arrow"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></span>
+          </a>
+          <a class="contact-row vk" href="https://vk.com/public213221448" target="_blank" rel="noopener">
+            <span class="contact-icon"><svg width="22" height="22" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12.8 17.2c-5.4 0-8.5-3.7-8.6-9.9h2.7c.1 4.6 2.1 6.5 3.7 6.9V7.3h2.6v3.9c1.6-.2 3.2-1.9 3.8-3.9h2.6c-.4 2.5-2.2 4.2-3.4 4.9 1.2.6 3.2 2.1 4 5h-2.9c-.6-1.9-2.1-3.4-4.1-3.6v3.6z"/></svg></span>
+            <span class="contact-text">
+              <span class="contact-label">Сообщество ВКонтакте</span>
+              <span class="contact-value">vk.com/public213221448</span>
+              <span class="contact-sub">Новости, расписание и сообщения секции</span>
+            </span>
+            <span class="contact-arrow"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></span>
+          </a>
+        </div>
+        <p class="contact-note">Актуальное расписание занятий и набор по возрастам уточняйте у тренеров Очагова П.В. и Калигина А.Н.: телефон спортшколы <a href="tel:+73467735704">+7 (34677) 35-704</a>, личный номер Очагова П.В. <a href="tel:+79991764645">+7 (999) 176-46-45</a> — или в официальной группе ВКонтакте.</p>
+      </div>
+    </div>
+  </div>
+</section>
+</main>
+
+<!-- ================= ПОДВАЛ ================= -->
+<footer class="footer">
+  <svg class="pitch-decor" style="top:-120px;right:-120px;width:460px;height:460px" viewBox="0 0 460 460" aria-hidden="true"><g fill="none" stroke="currentColor" stroke-width="2"><circle cx="230" cy="230" r="170"/><circle cx="230" cy="230" r="6" fill="currentColor"/><path d="M60 230H400"/></g></svg>
+  <div class="container">
+    <div class="footer-grid">
+      <div>
+        <a class="logo" href="#hero" aria-label="Наверх">
+          <img class="logo-img" id="logoFooterImg" src="images/logo.jpg" alt="Логотип футбольной секции пгт Междуреченский">
+          <span class="logo-text">ФУТБОЛ<span class="sep">|</span><span class="town">МЕЖДУРЕЧЕНСКИЙ</span></span>
+        </a>
+        <p class="footer-name">МБУ ДО «Районная спортивная школа имени И.В. Пахтышева» — секция футбола и мини-футбола (футзала) для детей и подростков.</p>
+        <p class="footer-director">Директор спортивной школы — Сафронов Дмитрий Викторович. Тренеры-преподаватели — Очагов Петр Владимирович и Калигин Александр Николаевич.</p>
+      </div>
+      <div>
+        <h4>Адрес</h4>
+        <p class="footer-addr">628200, ХМАО — Югра, Кондинский район, пгт Междуреченский, ул. Ленина, зд. 6А</p>
+        <p class="footer-addr" style="margin-top:10px">Открытые занятия в тёплый сезон — стадион «Юность», пгт Междуреченский.</p>
+      </div>
+      <div>
+        <h4>Контакты</h4>
+        <a class="footer-contact" href="tel:+73467735704"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.1" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 3h4l2 5-2.5 1.5a12 12 0 0 0 6 6L16 13l5 2v4a2 2 0 0 1-2 2A16 16 0 0 1 3 5a2 2 0 0 1 2-2"/></svg>+7 (34677) 35-704</a>
+        <a class="footer-contact" href="tel:+79991764645"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.1" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 3h4l2 5-2.5 1.5a12 12 0 0 0 6 6L16 13l5 2v4a2 2 0 0 1-2 2A16 16 0 0 1 3 5a2 2 0 0 1 2-2"/></svg>+7 (999) 176-46-45 (Очагов П.В.)</a>
+        <a class="footer-contact" href="mailto:rduch86@admkonda.ru"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.1" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="5" width="18" height="14" rx="3"/><path d="M3.5 7l8.5 6 8.5-6"/></svg>rduch86@admkonda.ru</a>
+        <a class="btn btn-vk btn-sm" href="https://vk.com/public213221448" target="_blank" rel="noopener" style="margin-top:6px">
+          <svg width="16" height="16" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12.8 17.2c-5.4 0-8.5-3.7-8.6-9.9h2.7c.1 4.6 2.1 6.5 3.7 6.9V7.3h2.6v3.9c1.6-.2 3.2-1.9 3.8-3.9h2.6c-.4 2.5-2.2 4.2-3.4 4.9 1.2.6 3.2 2.1 4 5h-2.9c-.6-1.9-2.1-3.4-4.1-3.6v3.6z"/></svg>
+          Сообщество ВКонтакте
+        </a>
+      </div>
+      <div class="footer-links">
+        <h4>Разделы</h4>
+        <a href="#about">О секции</a>
+        <a href="#coach">Тренеры</a>
+        <a href="#groups">Группы</a>
+        <a href="#gallery">Фотогалерея</a>
+        <a href="#venues">Площадки</a>
+        <a href="#signup">Запись</a>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <span>© <span id="year">2026</span> МБУ ДО «Районная спортивная школа имени И.В. Пахтышева»</span>
+      <span>Секция футбола и мини-футбола · пгт Междуреченский · Кондинский район · ХМАО — Югра</span>
+    </div>
+  </div>
+</footer>
+
+<button id="backTop" type="button" aria-label="Вернуться наверх">
+  <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 19V5M5 12l7-7 7 7"/></svg>
+</button>
+
+<!-- ================= ЛАЙТБОКС ================= -->
+<div id="lightbox" class="modal" role="dialog" aria-modal="true" aria-label="Просмотр фотографии" aria-hidden="true">
+  <div class="modal-backdrop" data-close="lightbox"></div>
+  <div class="lb-top">
+    <span class="lb-counter" id="lbCounter">01 / 04</span>
+    <button class="icon-btn" id="lbClose" type="button" aria-label="Закрыть просмотр" data-close="lightbox">
+      <svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" aria-hidden="true"><path d="M6 6l12 12M18 6L6 18"/></svg>
+    </button>
+  </div>
+  <button class="lb-arrow lb-prev" id="lbPrev" type="button" aria-label="Предыдущее фото" title="Назад">
+    <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M15 5l-7 7 7 7"/></svg>
+  </button>
+  <div class="lb-stage" id="lbStage">
+    <img id="lbImg" alt="" draggable="false">
+    <div class="lb-meta">
+      <span class="g-tag" id="lbTag"></span>
+      <p id="lbCaption"></p>
+    </div>
+  </div>
+  <button class="lb-arrow lb-next" id="lbNext" type="button" aria-label="Следующее фото" title="Вперёд">
+    <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M9 5l7 7-7 7"/></svg>
+  </button>
+</div>
+
+<script>
+(function () {
+  'use strict';
+  document.documentElement.classList.remove('no-js');
+
+  var $ = function (s, c) { return (c || document).querySelector(s); };
+  var $$ = function (s, c) { return Array.prototype.slice.call((c || document).querySelectorAll(s)); };
+  var reduceMotion = window.matchMedia && window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+
+  /* ==========================================================
+     SVG-иллюстрации: резервные заглушки (показываются, пока
+     реальные файлы images/*.jpg не добавлены рядом с index.html)
+     ========================================================== */
+  var clipSeq = 0;
+  function R(v) { return Math.round(v); }
+  function esc(s) { return String(s).replace(/&/g, '&amp;').replace(/</g, '&lt;').replace(/>/g, '&gt;').replace(/"/g, '&quot;'); }
+
+  function fig(x, y, h, kit, shorts, num, stripes) {
+    var w = h * 0.21, hr = h * 0.13;
+    var sy = y - h * 0.68, hy = y - h * 0.36, headY = sy - hr * 1.3;
+    var torso = 'M' + R(x - w) + ' ' + R(sy) + ' Q' + R(x) + ' ' + R(sy - h * 0.07) + ' ' + R(x + w) + ' ' + R(sy) + ' L' + R(x + w * 0.82) + ' ' + R(hy) + ' L' + R(x - w * 0.82) + ' ' + R(hy) + ' Z';
+    var s = '<g>';
+    s += '<rect x="' + R(x - w * 0.62) + '" y="' + R(hy) + '" width="' + R(w * 0.5) + '" height="' + R(y - hy) + '" rx="' + R(w * 0.22) + '" fill="' + shorts + '"/>';
+    s += '<rect x="' + R(x + w * 0.12) + '" y="' + R(hy) + '" width="' + R(w * 0.5) + '" height="' + R(y - hy) + '" rx="' + R(w * 0.22) + '" fill="' + shorts + '"/>';
+    s += '<path d="M' + R(x - w) + ' ' + R(sy + h * 0.05) + ' L' + R(x - w * 1.28) + ' ' + R(hy + h * 0.03) + '" stroke="#E8C39E" stroke-width="' + R(h * 0.075) + '" stroke-linecap="round"/>';
+    s += '<path d="M' + R(x + w) + ' ' + R(sy + h * 0.05) + ' L' + R(x + w * 1.28) + ' ' + R(hy + h * 0.03) + '" stroke="#E8C39E" stroke-width="' + R(h * 0.075) + '" stroke-linecap="round"/>';
+    s += '<path d="' + torso + '" fill="' + kit + '"/>';
+    if (stripes) {
+      var cid = 'tc' + (clipSeq++);
+      s += '<clipPath id="' + cid + '"><path d="' + torso + '"/></clipPath><g clip-path="url(#' + cid + ')">';
+      s += '<path d="M' + R(x - w * 1.3) + ' ' + R(sy + h * 0.04) + ' L' + R(x + w * 0.6) + ' ' + R(hy + h * 0.08) + '" stroke="#2F6BFF" stroke-width="' + R(h * 0.1) + '"/>';
+      s += '<path d="M' + R(x - w * 0.75) + ' ' + R(sy - h * 0.03) + ' L' + R(x + w * 1.15) + ' ' + R(hy + h * 0.03) + '" stroke="#7C4DFF" stroke-width="' + R(h * 0.055) + '"/>';
+      s += '</g>';
+    }
+    s += '<circle cx="' + R(x) + '" cy="' + R(headY) + '" r="' + R(hr) + '" fill="#E8C39E"/>';
+    s += '<path d="M' + R(x - hr) + ' ' + R(headY) + ' A' + R(hr) + ' ' + R(hr) + ' 0 0 1 ' + R(x + hr) + ' ' + R(headY) + ' Z" fill="#33261A"/>';
+    if (num) { s += '<text x="' + R(x) + '" y="' + R(sy + h * 0.17) + '" text-anchor="middle" font-family="Arial, sans-serif" font-weight="700" font-size="' + R(h * 0.15) + '" fill="#FFFFFF">' + num + '</text>'; }
+    return s + '</g>';
+  }
+  function linkArms(x1, x2, y) {
+    return '<path d="M' + R(x1) + ' ' + R(y) + ' Q' + R((x1 + x2) / 2) + ' ' + R(y - 14) + ' ' + R(x2) + ' ' + R(y) + '" fill="none" stroke="#E8C39E" stroke-width="9" stroke-linecap="round"/>';
+  }
+  function medal(x, y) {
+    return '<g><path d="M' + R(x - 7) + ' ' + R(y - 16) + ' L' + R(x) + ' ' + R(y) + ' L' + R(x + 7) + ' ' + R(y - 16) + ' Z" fill="#D64545"/><circle cx="' + R(x) + '" cy="' + R(y + 7) + '" r="8" fill="url(#gold)" stroke="#8A5A12" stroke-width="1.5"/></g>';
+  }
+  function bag(x, y) {
+    return '<g><rect x="' + R(x - 22) + '" y="' + R(y) + '" width="44" height="54" rx="4" fill="#F4F6FB"/><path d="M' + R(x - 12) + ' ' + R(y) + ' Q' + R(x) + ' ' + R(y - 16) + ' ' + R(x + 12) + ' ' + R(y) + '" fill="none" stroke="#C7D3EE" stroke-width="4"/><circle cx="' + R(x) + '" cy="' + R(y + 26) + '" r="9" fill="none" stroke="#198754" stroke-width="2.5"/></g>';
+  }
+  function trophy(x, y, s) {
+    return '<g transform="translate(' + R(x) + ' ' + R(y) + ') scale(' + s + ')">'
+      + '<rect x="-26" y="-8" width="52" height="8" rx="2" fill="#8A5A12"/>'
+      + '<rect x="-16" y="-20" width="32" height="12" rx="2" fill="#C98F1B"/>'
+      + '<rect x="-5" y="-38" width="10" height="18" fill="#C98F1B"/>'
+      + '<path d="M-30 -86L30 -86L30 -64Q30 -38 0 -38Q-30 -38 -30 -64Z" fill="url(#gold)"/>'
+      + '<path d="M-30 -80Q-52 -78 -46 -60Q-42 -48 -28 -50" fill="none" stroke="#C98F1B" stroke-width="6"/>'
+      + '<path d="M30 -80Q52 -78 46 -60Q42 -48 28 -50" fill="none" stroke="#C98F1B" stroke-width="6"/>'
+      + '<rect x="-32" y="-91" width="64" height="7" rx="2.5" fill="#F7D06B"/>'
+      + '<path d="M-13 -80L-5 -80L-9 -52Z" fill="#FFFFFF" opacity=".35"/></g>';
+  }
+  function ballSvg(x, y, r) {
+    return '<g transform="translate(' + R(x) + ' ' + R(y) + ')"><circle r="' + r + '" fill="#FFFFFF" stroke="#0B132B" stroke-width="' + (r * 0.08) + '"/><path d="M0 ' + (-r * 0.42) + 'L' + (r * 0.4) + ' ' + (-r * 0.13) + 'L' + (r * 0.25) + ' ' + (r * 0.36) + 'L' + (-r * 0.25) + ' ' + (r * 0.36) + 'L' + (-r * 0.4) + ' ' + (-r * 0.13) + 'Z" fill="#0B132B"/><path d="M0 ' + (-r) + 'V' + (-r * 0.42) + 'M' + (r * 0.95) + ' ' + (-r * 0.31) + 'L' + (r * 0.4) + ' ' + (-r * 0.13) + 'M' + (r * 0.59) + ' ' + (r * 0.81) + 'L' + (r * 0.25) + ' ' + (r * 0.36) + 'M' + (-r * 0.59) + ' ' + (r * 0.81) + 'L' + (-r * 0.25) + ' ' + (r * 0.36) + 'M' + (-r * 0.95) + ' ' + (-r * 0.31) + 'L' + (-r * 0.4) + ' ' + (-r * 0.13) + '" stroke="#0B132B" stroke-width="' + (r * 0.09) + '"/></g>';
+  }
+  var CONF = [[70, 70, 20, '#A3E635'], [160, 44, -15, '#F2C14E'], [260, 90, 40, '#4CC3FF'], [360, 52, -30, '#FFFFFF'], [470, 82, 15, '#A3E635'], [580, 46, -40, '#F2C14E'], [680, 86, 25, '#4CC3FF'], [742, 56, -20, '#FFFFFF'], [120, 132, 30, '#FFFFFF'], [620, 130, -25, '#A3E635']];
+  function confetti() {
+    var s = '';
+    for (var i = 0; i < CONF.length; i++) {
+      var c = CONF[i];
+      s += '<rect x="-6" y="-3" width="12" height="6" rx="1.5" fill="' + c[3] + '" opacity=".85" transform="translate(' + c[0] + ' ' + c[1] + ') rotate(' + c[2] + ')"/>';
+    }
+    return s;
+  }
+  function sceneMeeting() {
+    var s = '<rect x="0" y="470" width="800" height="130" fill="#0E1B3A"/><path d="M0 470H800" stroke="#22335F" stroke-width="3"/>';
+    s += '<rect x="560" y="150" width="190" height="240" rx="6" fill="#10203F" stroke="#22335F" stroke-width="3"/><path d="M560 230H750M560 310H750" stroke="#22335F" stroke-width="3"/>';
+    s += '<rect x="60" y="140" width="190" height="96" rx="6" fill="#0F5132" stroke="#A3E635" stroke-opacity=".5" stroke-width="2"/><path d="M84 172H226M84 196H190" stroke="#A3E635" stroke-width="6" stroke-linecap="round" opacity=".8"/>';
+    s += fig(300, 462, 196, '#8E9BB5', '#2A3654') + fig(392, 462, 206, '#5A6B8C', '#22304F') + fig(484, 462, 200, '#F4F6FB', '#2A3654') + fig(576, 462, 210, '#22304F', '#101A38') + fig(668, 462, 198, '#8E9BB5', '#22304F');
+    s += fig(150, 500, 258, '#F4F6FB', '#22304F');
+    s += fig(262, 522, 176, '#3E4F73', '#101A38') + fig(354, 522, 184, '#198754', '#0B132B') + fig(446, 522, 172, '#8E9BB5', '#2A3654') + fig(538, 522, 180, '#22304F', '#101A38') + fig(630, 522, 170, '#5A6B8C', '#22304F');
+    return s;
+  }
+  function sceneAwards() {
+    var s = '<rect width="800" height="260" fill="#2C3E63" opacity=".55"/>';
+    s += '<rect x="0" y="110" width="800" height="190" fill="url(#net)" opacity=".5"/><path d="M0 110H800" stroke="#8FA3C8" stroke-width="4" opacity=".6"/>';
+    s += '<rect x="0" y="300" width="800" height="300" fill="url(#grass)"/>';
+    s += '<g fill="#FFFFFF" opacity=".04"><rect x="90" y="300" width="90" height="300"/><rect x="270" y="300" width="90" height="300"/><rect x="450" y="300" width="90" height="300"/><rect x="630" y="300" width="90" height="300"/></g>';
+    s += '<path d="M0 336H800" stroke="#FFFFFF" stroke-width="3" opacity=".4"/>';
+    var xs = [130, 238, 346, 454, 562, 670], hs = [196, 204, 192, 206, 198, 202], i;
+    for (i = 0; i < xs.length; i++) { s += fig(xs[i], 524, hs[i], '#A3E635', '#101A38'); }
+    for (i = 0; i < xs.length; i++) { if (i !== 2 && i !== 5) { s += medal(xs[i], 524 - hs[i] * 0.56); } }
+    s += trophy(608, 470, 1.05);
+    s += bag(172, 470) + bag(300, 474) + bag(505, 472);
+    s += confetti();
+    return s;
+  }
+  function sceneLineup() {
+    var s = '<rect width="800" height="52" fill="#13224A"/>', i;
+    for (i = 0; i < 6; i++) {
+      var wx = 36 + i * 126;
+      s += '<rect x="' + wx + '" y="52" width="96" height="136" rx="4" fill="#B9D4E8" opacity=".85" stroke="#0B132B" stroke-width="4"/>';
+      s += '<path d="M' + (wx + 48) + ' 52v136M' + wx + ' 120h96" stroke="#0B132B" stroke-width="3"/>';
+    }
+    s += '<rect x="0" y="212" width="800" height="42" fill="#14264E"/><path d="M40 233H180M240 233H420M480 233H660" stroke="#4CC3FF" stroke-width="8" opacity=".5" stroke-linecap="round"/>';
+    s += '<rect x="0" y="430" width="800" height="170" fill="#7A5C40"/><path d="M0 452H800M0 478H800M0 504H800M0 530H800" stroke="#66492F" stroke-width="2" opacity=".7"/><path d="M0 470H800" stroke="#FFFFFF" stroke-width="3" opacity=".35"/>';
+    var xs = [92, 180, 268, 356, 444, 532, 620, 708], hs = [196, 204, 210, 198, 206, 194, 208, 190], nums = [3, 7, 12, 9, 11, 4, 10, 5];
+    for (i = 0; i < xs.length - 1; i++) { s += linkArms(xs[i], xs[i + 1], 524 - hs[i] * 0.68 + 8); }
+    for (i = 0; i < xs.length; i++) { s += fig(xs[i], 524, hs[i], '#101A38', '#0B132B', nums[i], true); }
+    return s;
+  }
+  function sceneCup() {
+    var s = '<rect x="90" y="120" width="620" height="310" fill="url(#net)"/><rect x="90" y="120" width="620" height="310" fill="none" stroke="#FFFFFF" stroke-width="8"/>';
+    s += '<rect x="0" y="430" width="800" height="170" fill="#7A5C40"/><path d="M0 452H800M0 478H800M0 504H800M0 530H800" stroke="#66492F" stroke-width="2" opacity=".7"/>';
+    var xs = [150, 235, 320, 405, 490, 575, 660], hs = [200, 194, 208, 212, 196, 206, 192], nums = [9, 4, 13, 10, 8, 14, 11], i;
+    for (i = 0; i < xs.length; i++) { s += fig(xs[i], 524, hs[i], '#101A38', '#0B132B', nums[i], true); }
+    s += '<g><rect x="284" y="428" width="72" height="52" rx="3" fill="#F7F3E8" stroke="#C98F1B" stroke-width="3"/><rect x="292" y="436" width="56" height="36" fill="none" stroke="#2F6BFF" stroke-width="1.5"/><path d="M300 448H340M300 458H332" stroke="#8E9BB5" stroke-width="2.5"/></g>';
+    s += trophy(405, 462, 1.2);
+    s += ballSvg(255, 556, 16);
+    s += confetti();
+    return s;
+  }
+  function photoPlaceholder(n, tag) {
+    var scenes = [sceneMeeting, sceneAwards, sceneLineup, sceneCup];
+    var inner = (scenes[n - 1] || sceneMeeting)();
+    var num = (n < 10 ? '0' : '') + n;
+    var svg = '<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 600">'
+      + '<defs>'
+      + '<linearGradient id="bg" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#15264E"/><stop offset="1" stop-color="#0B132B"/></linearGradient>'
+      + '<linearGradient id="gold" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#F7D06B"/><stop offset="1" stop-color="#C98F1B"/></linearGradient>'
+      + '<linearGradient id="grass" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#17784A"/><stop offset="1" stop-color="#0F5132"/></linearGradient>'
+      + '<radialGradient id="vin" cx="0.5" cy="0.42" r="0.8"><stop offset="0.55" stop-color="#02060F" stop-opacity="0"/><stop offset="1" stop-color="#02060F" stop-opacity="0.55"/></radialGradient>'
+      + '<pattern id="net" width="16" height="16" patternUnits="userSpaceOnUse"><path d="M0 0H16M0 0V16" stroke="#FFFFFF" stroke-opacity="0.3" stroke-width="1.5"/></pattern>'
+      + '</defs>'
+      + '<rect width="800" height="600" fill="url(#bg)"/>' + inner
+      + '<rect width="800" height="600" fill="url(#vin)"/>'
+      + '<g font-family="Arial, Helvetica, sans-serif" font-weight="700">'
+      + '<rect x="24" y="24" rx="9" width="122" height="34" fill="#0B132B" fill-opacity="0.82" stroke="#A3E635" stroke-opacity="0.6"/>'
+      + '<text x="85" y="47" text-anchor="middle" font-size="16" letter-spacing="2" fill="#A3E635">ФОТО ' + num + '</text>'
+      + '<rect x="640" y="24" rx="9" width="136" height="34" fill="#0B132B" fill-opacity="0.82" stroke="#FFFFFF" stroke-opacity="0.25"/>'
+      + '<text x="708" y="46" text-anchor="middle" font-size="13" letter-spacing="1" fill="#EAF0FF">' + esc(String(tag || 'Фото').toUpperCase()) + '</text>'
+      + '</g></svg>';
+    return 'data:image/svg+xml;charset=utf-8,' + encodeURIComponent(svg);
+  }
+  function coachPlaceholder(fullName) {
+    var name = fullName || 'Очагов Петр Владимирович';
+    var svg = '<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 800">'
+      + '<defs><linearGradient id="cg" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#12693F"/><stop offset="1" stop-color="#0A3B24"/></linearGradient></defs>'
+      + '<rect width="640" height="800" fill="url(#cg)"/>'
+      + '<g fill="#FFFFFF" opacity=".03"><rect x="80" y="0" width="80" height="800"/><rect x="240" y="0" width="80" height="800"/><rect x="400" y="0" width="80" height="800"/><rect x="560" y="0" width="80" height="800"/></g>'
+      + '<path d="M320 120L520 180V430Q520 620 320 700Q120 620 120 430V180Z" fill="#A3E635" fill-opacity=".05" stroke="#A3E635" stroke-opacity=".55" stroke-width="3"/>'
+      + ballSvg(320, 208, 18).replace(/#0B132B/g, '#0F5132')
+      + '<circle cx="320" cy="350" r="80" fill="none" stroke="#A3E635" stroke-width="6"/>'
+      + '<path d="M185 565Q320 425 455 565" fill="none" stroke="#A3E635" stroke-width="6" stroke-linecap="round"/>'
+      + '<g font-family="Arial, Helvetica, sans-serif" text-anchor="middle">'
+      + '<text x="320" y="648" font-size="26" font-weight="700" letter-spacing="4" fill="#FFFFFF">ПОРТРЕТ ТРЕНЕРА</text>'
+      + '<text x="320" y="682" font-size="16" fill="#CDE8D8">' + esc(name) + '</text>'
+      + '</g></svg>';
+    return 'data:image/svg+xml;charset=utf-8,' + encodeURIComponent(svg);
+  }
+  function logoFallback() {
+    var svg = '<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 96 96">'
+      + '<defs><linearGradient id="lgf" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#198754"/><stop offset="1" stop-color="#0F5132"/></linearGradient></defs>'
+      + '<rect width="96" height="96" fill="#0E1B3A"/>'
+      + '<g transform="translate(26 23)">'
+      + '<path d="M22 1.5L41.5 8v17c0 12-8.5 19.5-19.5 23.5C11 44.5 2.5 37 2.5 25V8Z" fill="url(#lgf)" stroke="#A3E635" stroke-width="2"/>'
+      + '<circle cx="22" cy="23" r="11.5" fill="#FFFFFF"/>'
+      + '<path d="M22 17.2l5.5 4-2.1 6.5h-6.8l-2.1-6.5z" fill="#0B132B"/>'
+      + '<path d="M22 11.5v5.7M32.9 19.6l-5.4 1.6M28.7 32.3l-3.3-4.6M15.3 32.3l3.3-4.6M11.1 19.6l5.4 1.6" stroke="#0B132B" stroke-width="1.6"/>'
+      + '<path d="M13 40.5h18" stroke="#A3E635" stroke-width="2.4" stroke-linecap="round"/>'
+      + '</g></svg>';
+    return 'data:image/svg+xml;charset=utf-8,' + encodeURIComponent(svg);
+  }
+  function venueUri(inner) {
+    return 'data:image/svg+xml;charset=utf-8,' + encodeURIComponent('<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 520 240" preserveAspectRatio="xMidYMid slice">' + inner + '</svg>');
+  }
+  function hallScene() {
+    return venueUri('<defs><linearGradient id="vg-a" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#13224A"/><stop offset="1" stop-color="#0B132B"/></linearGradient><linearGradient id="vg-f" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#7A5C40"/><stop offset="1" stop-color="#5C452E"/></linearGradient><pattern id="vg-net" width="9" height="9" patternUnits="userSpaceOnUse"><path d="M0 0H9M0 0V9" stroke="#FFFFFF" stroke-opacity=".4" stroke-width="1"/></pattern></defs><rect width="520" height="240" fill="url(#vg-a)"/><path d="M0 40L40 18L80 40L120 18L160 40L200 18L240 40L280 18L320 40L360 18L400 40L440 18L480 40L520 18" fill="none" stroke="#22335F" stroke-width="4"/><path d="M40 18V6M200 18V6M360 18V6M0 6H520" stroke="#1B2A52" stroke-width="3"/><g><rect x="28" y="62" width="74" height="58" rx="4" fill="#B9D4E8" opacity=".85"/><path d="M65 62v58M28 91h74" stroke="#0B132B" stroke-width="3"/><rect x="128" y="62" width="74" height="58" rx="4" fill="#B9D4E8" opacity=".85"/><path d="M165 62v58M128 91h74" stroke="#0B132B" stroke-width="3"/><rect x="228" y="62" width="74" height="58" rx="4" fill="#B9D4E8" opacity=".85"/><path d="M265 62v58M228 91h74" stroke="#0B132B" stroke-width="3"/><rect x="328" y="62" width="74" height="58" rx="4" fill="#B9D4E8" opacity=".85"/><path d="M365 62v58M328 91h74" stroke="#0B132B" stroke-width="3"/><rect x="428" y="62" width="74" height="58" rx="4" fill="#B9D4E8" opacity=".85"/><path d="M465 62v58M428 91h74" stroke="#0B132B" stroke-width="3"/></g><rect x="0" y="128" width="520" height="34" fill="#0E1B3A"/><line x1="0" y1="160" x2="520" y2="160" stroke="#A3E635" stroke-width="2" opacity=".7"/><rect x="0" y="162" width="520" height="78" fill="url(#vg-f)"/><path d="M0 180H520M0 200H520M0 220H520" stroke="#4E3A27" stroke-width="1.6" opacity=".7"/><path d="M260 162V240" stroke="#FFFFFF" stroke-width="2" opacity=".5"/><ellipse cx="260" cy="202" rx="58" ry="17" fill="none" stroke="#FFFFFF" stroke-width="2" opacity=".55"/><rect x="16" y="172" width="34" height="42" fill="url(#vg-net)" stroke="#FFFFFF" stroke-width="3"/><rect x="470" y="172" width="34" height="42" fill="url(#vg-net)" stroke="#FFFFFF" stroke-width="3"/><circle cx="260" cy="202" r="6" fill="#FFFFFF"/><path d="M260 199l2.8 2-1.1 3.4h-3.4l-1.1-3.4z" fill="#0B132B"/>');
+  }
+  function stadiumScene() {
+    return venueUri('<defs><linearGradient id="vs-a" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#0E1B3A"/><stop offset="1" stop-color="#1B3B6B"/></linearGradient><linearGradient id="vs-b" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#FFFFFF" stop-opacity=".5"/><stop offset="1" stop-color="#FFFFFF" stop-opacity="0"/></linearGradient></defs><rect width="520" height="240" fill="url(#vs-a)"/><g fill="#FFFFFF" opacity=".5"><circle cx="60" cy="26" r="1.6"/><circle cx="150" cy="14" r="1.3"/><circle cx="250" cy="30" r="1.6"/><circle cx="340" cy="12" r="1.3"/><circle cx="430" cy="24" r="1.6"/><circle cx="490" cy="40" r="1.3"/></g><polygon points="50,46 90,46 160,164 -20,164" fill="url(#vs-b)" opacity=".16"/><polygon points="430,46 470,46 540,164 360,164" fill="url(#vs-b)" opacity=".16"/><path d="M70 46V112M450 46V112" stroke="#22335F" stroke-width="5"/><rect x="46" y="32" width="48" height="15" rx="3" fill="#16264D" stroke="#22335F" stroke-width="2"/><rect x="426" y="32" width="48" height="15" rx="3" fill="#16264D" stroke="#22335F" stroke-width="2"/><g fill="#FFFFFF"><circle cx="56" cy="39.5" r="2.6"/><circle cx="66" cy="39.5" r="2.6"/><circle cx="76" cy="39.5" r="2.6"/><circle cx="86" cy="39.5" r="2.6"/><circle cx="436" cy="39.5" r="2.6"/><circle cx="446" cy="39.5" r="2.6"/><circle cx="456" cy="39.5" r="2.6"/><circle cx="466" cy="39.5" r="2.6"/></g><rect x="52" y="100" width="416" height="10" fill="#0E1B3A"/><rect x="60" y="110" width="400" height="52" fill="#16264D"/><path d="M60 124H460M60 138H460M60 152H460" stroke="#22335F" stroke-width="3"/><path d="M260 58V100" stroke="#8FA3C8" stroke-width="3"/><rect x="262" y="60" width="27" height="6.5" fill="#FFFFFF"/><rect x="262" y="66.5" width="27" height="6.5" fill="#2F6BFF"/><rect x="262" y="73" width="27" height="6.5" fill="#E4573D"/><rect x="0" y="162" width="520" height="78" fill="#0F5132"/><g fill="#17784A" opacity=".55"><rect x="0" y="162" width="52" height="78"/><rect x="104" y="162" width="52" height="78"/><rect x="208" y="162" width="52" height="78"/><rect x="312" y="162" width="52" height="78"/><rect x="416" y="162" width="52" height="78"/></g><path d="M260 162V240" stroke="#FFFFFF" stroke-width="2" opacity=".5"/><ellipse cx="260" cy="202" rx="46" ry="15" fill="none" stroke="#FFFFFF" stroke-width="2" opacity=".55"/><rect x="0" y="178" width="42" height="48" fill="none" stroke="#FFFFFF" stroke-width="2" opacity=".4"/><rect x="478" y="178" width="42" height="48" fill="none" stroke="#FFFFFF" stroke-width="2" opacity=".4"/><path d="M14 176V158" stroke="#C7D3EE" stroke-width="2.4"/><path d="M14 158l16 5-16 5z" fill="#A3E635"/><circle cx="260" cy="202" r="5.5" fill="#FFFFFF"/><path d="M260 199.2l2.6 1.9-1 3.1h-3.2l-1-3.1z" fill="#0B132B"/>');
+  }
+
+  /* Резервный обработчик: если локальный файл отсутствует — показать SVG-иллюстрацию.
+     Проверка complete/naturalWidth страхует от гонки, когда error случился до навешивания слушателя. */
+  function guardImage(img, fallbackSrc) {
+    if (!img) { return; }
+    function apply() {
+      if (img.dataset.fb) { return; }
+      img.dataset.fb = '1';
+      img.src = fallbackSrc;
+    }
+    img.addEventListener('error', apply);
+    if (img.complete && img.naturalWidth === 0) { apply(); }
+  }
+
+  /* ==========================================================
+     Данные галереи: прямые пути к локальным файлам (папка images/).
+     ========================================================== */
+  var GALLERY_DATA = [
+    { src: 'images/photo1.jpg', tag: 'Воспитание', caption: 'Не только футбол: патриотическая встреча воспитанников секции с наставником' },
+    { src: 'images/photo2.jpg', tag: 'Турнир', caption: 'Летний турнир: медали, кубок и подарки команде' },
+    { src: 'images/photo3.jpg', tag: 'Команда', caption: 'Команда мини-футбола перед выездным матчем в Советском' },
+    { src: 'images/photo4.jpg', tag: 'Победа', caption: 'Победители турнира: заслуженный кубок и грамота' }
+  ];
+  var galleryItems = GALLERY_DATA.map(function (d, i) {
+    return { src: d.src, tag: d.tag, caption: d.caption, n: i + 1 };
+  });
+
+  var grid = $('#galleryGrid');
+  var ICON_EXPAND = '<svg viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="11" cy="11" r="7"/><path d="M21 21l-4.3-4.3M11 8v6M8 11h6"/></svg>';
+
+  function makeEl(tag, cls, text) {
+    var el = document.createElement(tag);
+    if (cls) { el.className = cls; }
+    if (text != null) { el.textContent = text; }
+    return el;
+  }
+  function pad2(n) { return (n < 10 ? '0' : '') + n; }
+
+  function renderGallery() {
+    grid.innerHTML = '';
+    galleryItems.forEach(function (it, i) {
+      var f = makeEl('figure', 'g-item ' + ['g-a', 'g-b', 'g-c', 'g-d'][i]);
+      f.tabIndex = 0;
+      f.setAttribute('role', 'button');
+      f.setAttribute('aria-label', 'Открыть фото: ' + it.caption);
+      f.dataset.index = String(i);
+      f.style.animationDelay = (i * 0.05) + 's';
+      var img = document.createElement('img');
+      img.loading = i > 1 ? 'lazy' : 'eager';
+      img.decoding = 'async';
+      img.draggable = false;
+      img.alt = it.caption;
+      img.addEventListener('error', function () {
+        if (img.dataset.fb) { return; }
+        img.dataset.fb = '1';
+        img.src = photoPlaceholder(it.n, it.tag);
+      });
+      img.src = it.src;
+      f.appendChild(img);
+      f.appendChild(makeEl('span', 'g-index', pad2(i + 1)));
+      var cap = makeEl('figcaption', 'g-cap');
+      cap.appendChild(makeEl('span', 'g-tag', it.tag));
+      cap.appendChild(makeEl('span', 'g-text', it.caption));
+      f.appendChild(cap);
+      var zoom = makeEl('span', 'g-zoom');
+      zoom.innerHTML = ICON_EXPAND;
+      f.appendChild(zoom);
+      grid.appendChild(f);
+    });
+  }
+
+  grid.addEventListener('click', function (e) {
+    var f = e.target.closest ? e.target.closest('.g-item') : null;
+    if (f) { openLightbox(parseInt(f.dataset.index, 10)); }
+  });
+  grid.addEventListener('keydown', function (e) {
+    if ((e.key === 'Enter' || e.key === ' ') && e.target.classList && e.target.classList.contains('g-item')) {
+      e.preventDefault();
+      openLightbox(parseInt(e.target.dataset.index, 10));
+    }
+  });
+
+  /* ---------- логотип, портреты тренеров и фото площадок ---------- */
+  guardImage($('#logoImg'), logoFallback());
+  guardImage($('#logoFooterImg'), logoFallback());
+  guardImage($('#coachImg'), coachPlaceholder('Очагов Петр Владимирович'));
+  guardImage($('#coach2Img'), coachPlaceholder('Калигин Александр Николаевич'));
+  guardImage($('#hallImg'), hallScene());
+  guardImage($('#stadiumImg'), stadiumScene());
+
+  /* ==========================================================
+     Лайтбокс
+     ========================================================== */
+  var lightbox = $('#lightbox');
+  var lbImg = $('#lbImg');
+  var lbTag = $('#lbTag');
+  var lbCaption = $('#lbCaption');
+  var lbCounter = $('#lbCounter');
+  var activeModal = null;
+  var lastFocus = null;
+  var lockCount = 0;
+  var lbIndex = 0;
+
+  function lockScroll() { lockCount++; document.body.classList.add('locked'); }
+  function unlockScroll() { lockCount = Math.max(0, lockCount - 1); if (!lockCount) { document.body.classList.remove('locked'); } }
+
+  function openModal(m) {
+    if (activeModal && activeModal !== m) { closeModal(activeModal); }
+    activeModal = m;
+    lastFocus = document.activeElement;
+    m.classList.add('open');
+    m.setAttribute('aria-hidden', 'false');
+    lockScroll();
+    var focusables = $$('button, a[href], input, select, textarea', m).filter(function (el) { return el.getClientRects().length; });
+    if (focusables.length) { focusables[0].focus(); }
+  }
+  function closeModal(m) {
+    m.classList.remove('open');
+    m.setAttribute('aria-hidden', 'true');
+    if (activeModal === m) { activeModal = null; }
+    unlockScroll();
+    if (lastFocus && typeof lastFocus.focus === 'function') { lastFocus.focus(); }
+  }
+  document.addEventListener('click', function (e) {
+    if (suppressClose) { suppressClose = false; return; }
+    var c = e.target.closest ? e.target.closest('[data-close]') : null;
+    if (c) {
+      var m = document.getElementById(c.getAttribute('data-close'));
+      if (m) { closeModal(m); }
+    }
+  });
+
+  function lbUpdate() {
+    var it = galleryItems[lbIndex];
+    if (!it) { return; }
+    lbImg.dataset.fb = '';
+    lbImg.src = it.src;
+    lbImg.alt = it.caption;
+    lbTag.textContent = it.tag;
+    lbCaption.textContent = it.caption;
+    lbCounter.textContent = pad2(lbIndex + 1) + ' / ' + pad2(galleryItems.length);
+    if (!reduceMotion && lbImg.animate) {
+      lbImg.animate([{ opacity: 0.25, transform: 'scale(.985)' }, { opacity: 1, transform: 'scale(1)' }], { duration: 220, easing: 'ease-out' });
+    }
+  }
+  lbImg.addEventListener('error', function () {
+    if (lbImg.dataset.fb) { return; }
+    lbImg.dataset.fb = '1';
+    var it = galleryItems[lbIndex];
+    lbImg.src = photoPlaceholder((it && it.n) || 1, (it && it.tag) || 'Фото');
+  });
+  function openLightbox(i) {
+    if (!galleryItems.length) { return; }
+    lbIndex = Math.max(0, Math.min(i, galleryItems.length - 1));
+    lbUpdate();
+    openModal(lightbox);
+  }
+  function lbNav(d) {
+    if (!galleryItems.length) { return; }
+    lbIndex = (lbIndex + d + galleryItems.length) % galleryItems.length;
+    lbUpdate();
+  }
+  $('#lbPrev').addEventListener('click', function () { lbNav(-1); });
+  $('#lbNext').addEventListener('click', function () { lbNav(1); });
+
+  var swipeX = null;
+  var suppressClose = false;
+  lightbox.addEventListener('pointerdown', function (e) {
+    if (e.target.closest && e.target.closest('button')) { swipeX = null; return; }
+    swipeX = e.clientX;
+  });
+  lightbox.addEventListener('pointerup', function (e) {
+    if (swipeX == null) { return; }
+    var dx = e.clientX - swipeX;
+    swipeX = null;
+    if (Math.abs(dx) > 48) { suppressClose = true; lbNav(dx < 0 ? 1 : -1); }
+  });
+
+  document.addEventListener('keydown', function (e) {
+    if (activeModal) {
+      if (e.key === 'Escape') { e.preventDefault(); closeModal(activeModal); return; }
+      if (activeModal === lightbox) {
+        if (e.key === 'ArrowRight') { e.preventDefault(); lbNav(1); return; }
+        if (e.key === 'ArrowLeft') { e.preventDefault(); lbNav(-1); return; }
+      }
+      if (e.key === 'Tab') {
+        var focusables = $$('button, a[href], input, select, textarea', activeModal).filter(function (el) { return el.getClientRects().length; });
+        if (!focusables.length) { return; }
+        var first = focusables[0], last = focusables[focusables.length - 1];
+        if (e.shiftKey && document.activeElement === first) { e.preventDefault(); last.focus(); }
+        else if (!e.shiftKey && document.activeElement === last) { e.preventDefault(); first.focus(); }
+      }
+      return;
+    }
+    if (e.key === 'Escape' && menuOpen) { closeMenu(); }
+  });
+
+  /* ==========================================================
+     Шапка, прогресс, бургер-меню, scrollspy
+     ========================================================== */
+  var header = $('#header');
+  var progress = $('#progress');
+  var backTop = $('#backTop');
+  var burgerBtn = $('#burgerBtn');
+  var mobileMenu = $('#mobileMenu');
+  var menuScrim = $('#menuScrim');
+  var menuOpen = false;
+  var ticking = false;
+
+  function onScroll() {
+    var y = window.scrollY || document.documentElement.scrollTop;
+    header.classList.toggle('scrolled', y > 8);
+    var h = document.documentElement.scrollHeight - window.innerHeight;
+    progress.style.width = (h > 0 ? (y / h) * 100 : 0) + '%';
+    backTop.classList.toggle('show', y > 700);
+    ticking = false;
+  }
+  window.addEventListener('scroll', function () {
+    if (!ticking) { ticking = true; window.requestAnimationFrame(onScroll); }
+  }, { passive: true });
+  onScroll();
+
+  function openMenu() {
+    menuOpen = true;
+    burgerBtn.classList.add('open');
+    burgerBtn.setAttribute('aria-expanded', 'true');
+    burgerBtn.setAttribute('aria-label', 'Закрыть меню');
+    mobileMenu.classList.add('open');
+    mobileMenu.setAttribute('aria-hidden', 'false');
+    menuScrim.hidden = false;
+    lockScroll();
+  }
+  function closeMenu() {
+    if (!menuOpen) { return; }
+    menuOpen = false;
+    burgerBtn.classList.remove('open');
+    burgerBtn.setAttribute('aria-expanded', 'false');
+    burgerBtn.setAttribute('aria-label', 'Открыть меню');
+    mobileMenu.classList.remove('open');
+    mobileMenu.setAttribute('aria-hidden', 'true');
+    menuScrim.hidden = true;
+    unlockScroll();
+  }
+  burgerBtn.addEventListener('click', function () { menuOpen ? closeMenu() : openMenu(); });
+  menuScrim.addEventListener('click', closeMenu);
+  $$('.m-link, .m-contacts a', mobileMenu).forEach(function (a) { a.addEventListener('click', closeMenu); });
+  window.addEventListener('resize', function () { if (window.innerWidth > 1024 && menuOpen) { closeMenu(); } });
+
+  backTop.addEventListener('click', function () { window.scrollTo({ top: 0, behavior: reduceMotion ? 'auto' : 'smooth' }); });
+
+  var navLinks = $$('.main-nav .nav-link');
+  function setActive(id) {
+    navLinks.forEach(function (a) { a.classList.toggle('active', a.getAttribute('href') === '#' + id); });
+  }
+  if ('IntersectionObserver' in window) {
+    var spy = new IntersectionObserver(function (entries) {
+      entries.forEach(function (en) { if (en.isIntersecting) { setActive(en.target.id); } });
+    }, { rootMargin: '-40% 0px -55% 0px', threshold: 0 });
+    $$('main section[id]').forEach(function (s) { spy.observe(s); });
+  }
+
+  /* ---------- появление блоков и счётчики ---------- */
+  var revealEls = $$('.reveal');
+  if ('IntersectionObserver' in window && !reduceMotion) {
+    var ro = new IntersectionObserver(function (entries) {
+      entries.forEach(function (en) {
+        if (en.isIntersecting) { en.target.classList.add('in'); ro.unobserve(en.target); }
+      });
+    }, { threshold: 0.12, rootMargin: '0px 0px -6% 0px' });
+    revealEls.forEach(function (el) { ro.observe(el); });
+  } else {
+    revealEls.forEach(function (el) { el.classList.add('in'); });
+  }
+
+  function animateCount(el) {
+    var target = parseInt(el.dataset.count, 10) || 0;
+    if (reduceMotion) { el.textContent = String(target); return; }
+    var t0 = null, dur = 1200;
+    function tick(t) {
+      if (t0 == null) { t0 = t; }
+      var p = Math.min(1, (t - t0) / dur);
+      var eased = 1 - Math.pow(1 - p, 3);
+      el.textContent = String(Math.round(target * eased));
+      if (p < 1) { window.requestAnimationFrame(tick); }
+    }
+    window.requestAnimationFrame(tick);
+  }
+  var statsBox = $('#heroStats');
+  if (statsBox) {
+    if ('IntersectionObserver' in window) {
+      var so = new IntersectionObserver(function (entries) {
+        entries.forEach(function (en) {
+          if (en.isIntersecting) {
+            $$('.stat-num', statsBox).forEach(animateCount);
+            so.disconnect();
+          }
+        });
+      }, { threshold: 0.4 });
+      so.observe(statsBox);
+    } else {
+      $$('.stat-num', statsBox).forEach(animateCount);
+    }
+  }
+
+  /* ---------- бегущая строка: дублируем содержимое для бесшовного цикла ---------- */
+  var tickerTrack = $('#tickerTrack');
+  if (tickerTrack) { tickerTrack.innerHTML += tickerTrack.innerHTML; }
+
+  /* ==========================================================
+     Вкладки возрастных групп
+     ========================================================== */
+  var tabBtns = $$('.tab-btn');
+  function activateTab(btn) {
+    tabBtns.forEach(function (b) {
+      var on = b === btn;
+      b.classList.toggle('active', on);
+      b.setAttribute('aria-selected', on ? 'true' : 'false');
+      b.tabIndex = on ? 0 : -1;
+      var panel = document.getElementById(b.dataset.panel);
+      if (panel) {
+        panel.classList.toggle('active', on);
+        if (on) { panel.removeAttribute('hidden'); } else { panel.setAttribute('hidden', ''); }
+      }
+    });
+  }
+  tabBtns.forEach(function (b) { b.addEventListener('click', function () { activateTab(b); }); });
+  var tablist = $('#groupsTabs');
+  tablist.addEventListener('keydown', function (e) {
+    var idx = tabBtns.indexOf(document.activeElement);
+    if (idx < 0) { return; }
+    var next = null;
+    if (e.key === 'ArrowRight') { next = (idx + 1) % tabBtns.length; }
+    else if (e.key === 'ArrowLeft') { next = (idx - 1 + tabBtns.length) % tabBtns.length; }
+    else if (e.key === 'Home') { next = 0; }
+    else if (e.key === 'End') { next = tabBtns.length - 1; }
+    if (next != null) {
+      e.preventDefault();
+      activateTab(tabBtns[next]);
+      tabBtns[next].focus();
+    }
+  });
+
+  /* ---------- год в подвале и первый рендер ---------- */
+  $('#year').textContent = String(new Date().getFullYear());
+  renderGallery();
+})();
+</script>
+</body>
+</html>
